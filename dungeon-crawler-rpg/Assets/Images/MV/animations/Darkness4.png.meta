@@ -1,0 +1,6994 @@
+fileFormatVersion: 2
+guid: c039d14d0a889dc489db6640cee2539a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1275714317853762673
+    second: Darkness4_0
+  - first:
+      213: 2128586691253083810
+    second: Darkness4_1
+  - first:
+      213: -6502891130844312634
+    second: Darkness4_2
+  - first:
+      213: -9201607205582921649
+    second: Darkness4_3
+  - first:
+      213: -92720992134874248
+    second: Darkness4_4
+  - first:
+      213: 2490331269480138148
+    second: Darkness4_5
+  - first:
+      213: -310570939026882595
+    second: Darkness4_6
+  - first:
+      213: 7771686454070162536
+    second: Darkness4_7
+  - first:
+      213: 1285418778728065084
+    second: Darkness4_8
+  - first:
+      213: -3915923637057182081
+    second: Darkness4_9
+  - first:
+      213: 1417485153595642412
+    second: Darkness4_10
+  - first:
+      213: -5990767358411634844
+    second: Darkness4_11
+  - first:
+      213: 7047970517542684792
+    second: Darkness4_12
+  - first:
+      213: -2267326156406914820
+    second: Darkness4_13
+  - first:
+      213: -8052417885183487024
+    second: Darkness4_14
+  - first:
+      213: -8973892479305715753
+    second: Darkness4_15
+  - first:
+      213: 1858245109620303985
+    second: Darkness4_16
+  - first:
+      213: -4547202476792959356
+    second: Darkness4_17
+  - first:
+      213: -6738423598595289930
+    second: Darkness4_18
+  - first:
+      213: 1676267721975261714
+    second: Darkness4_19
+  - first:
+      213: -4892721884153874407
+    second: Darkness4_20
+  - first:
+      213: 6982485944615941661
+    second: Darkness4_21
+  - first:
+      213: -7358799821175431464
+    second: Darkness4_22
+  - first:
+      213: 7428592407579763594
+    second: Darkness4_23
+  - first:
+      213: -6272737523918934496
+    second: Darkness4_24
+  - first:
+      213: -6277348316002405332
+    second: Darkness4_25
+  - first:
+      213: 5873255518687815938
+    second: Darkness4_26
+  - first:
+      213: -4373694732284435852
+    second: Darkness4_27
+  - first:
+      213: 1140647523447728524
+    second: Darkness4_28
+  - first:
+      213: 867925652639784797
+    second: Darkness4_29
+  - first:
+      213: -4922265340967767952
+    second: Darkness4_30
+  - first:
+      213: -5436686355195670912
+    second: Darkness4_31
+  - first:
+      213: -5531879702705193170
+    second: Darkness4_32
+  - first:
+      213: 4312819417549909313
+    second: Darkness4_33
+  - first:
+      213: 294890393410235106
+    second: Darkness4_34
+  - first:
+      213: -736508926353550065
+    second: Darkness4_35
+  - first:
+      213: -895689677082668781
+    second: Darkness4_36
+  - first:
+      213: 3758122896445199525
+    second: Darkness4_37
+  - first:
+      213: -3642819638900921290
+    second: Darkness4_38
+  - first:
+      213: -4544644757897039951
+    second: Darkness4_39
+  - first:
+      213: -1212234470244007983
+    second: Darkness4_40
+  - first:
+      213: 7411325452549567566
+    second: Darkness4_41
+  - first:
+      213: 1311700670386763314
+    second: Darkness4_42
+  - first:
+      213: -7146140654649347567
+    second: Darkness4_43
+  - first:
+      213: 6626745137606877861
+    second: Darkness4_44
+  - first:
+      213: -2437913510026890472
+    second: Darkness4_45
+  - first:
+      213: 5276916688112541150
+    second: Darkness4_46
+  - first:
+      213: -6830188568995937921
+    second: Darkness4_47
+  - first:
+      213: 3853877718029235735
+    second: Darkness4_48
+  - first:
+      213: -2184416675908891259
+    second: Darkness4_49
+  - first:
+      213: -7511879977777459867
+    second: Darkness4_50
+  - first:
+      213: 5114089691392900113
+    second: Darkness4_51
+  - first:
+      213: -4685080527648735495
+    second: Darkness4_52
+  - first:
+      213: -5410637484346275471
+    second: Darkness4_53
+  - first:
+      213: -5094018037276020654
+    second: Darkness4_54
+  - first:
+      213: 6178935229334781955
+    second: Darkness4_55
+  - first:
+      213: 6219048424073971339
+    second: Darkness4_56
+  - first:
+      213: -8089641978019107450
+    second: Darkness4_57
+  - first:
+      213: -4364254938408015146
+    second: Darkness4_58
+  - first:
+      213: -7973226745013155445
+    second: Darkness4_59
+  - first:
+      213: -26005876885172898
+    second: Darkness4_60
+  - first:
+      213: 621325438458492802
+    second: Darkness4_61
+  - first:
+      213: 4383971361341580397
+    second: Darkness4_62
+  - first:
+      213: -1635477972569985411
+    second: Darkness4_63
+  - first:
+      213: 991722163598539563
+    second: Darkness4_64
+  - first:
+      213: 5929843310543652296
+    second: Darkness4_65
+  - first:
+      213: 1938918792609737689
+    second: Darkness4_66
+  - first:
+      213: -2266630705387619997
+    second: Darkness4_67
+  - first:
+      213: -2155489438801239998
+    second: Darkness4_68
+  - first:
+      213: 1089187686622566301
+    second: Darkness4_69
+  - first:
+      213: -8404010532968386562
+    second: Darkness4_70
+  - first:
+      213: -2917344700645509532
+    second: Darkness4_71
+  - first:
+      213: 3735723954711480228
+    second: Darkness4_72
+  - first:
+      213: 5747242469959524464
+    second: Darkness4_73
+  - first:
+      213: -4440140898262488470
+    second: Darkness4_74
+  - first:
+      213: 6020258130262394265
+    second: Darkness4_75
+  - first:
+      213: -6307474764671917276
+    second: Darkness4_76
+  - first:
+      213: 7297636674241746091
+    second: Darkness4_77
+  - first:
+      213: 4514305310360682661
+    second: Darkness4_78
+  - first:
+      213: -6464828851964432670
+    second: Darkness4_79
+  - first:
+      213: -2796685030633825047
+    second: Darkness4_80
+  - first:
+      213: -6846117530994953202
+    second: Darkness4_81
+  - first:
+      213: 3291993510934983502
+    second: Darkness4_82
+  - first:
+      213: -546838395308344813
+    second: Darkness4_83
+  - first:
+      213: -7677131371848687077
+    second: Darkness4_84
+  - first:
+      213: -8938108414591525228
+    second: Darkness4_85
+  - first:
+      213: -5043635612853994327
+    second: Darkness4_86
+  - first:
+      213: -3491746776353929331
+    second: Darkness4_87
+  - first:
+      213: 5147080055906824723
+    second: Darkness4_88
+  - first:
+      213: -6243995279681591160
+    second: Darkness4_89
+  - first:
+      213: -4206744906748655575
+    second: Darkness4_90
+  - first:
+      213: 2109257320904319771
+    second: Darkness4_91
+  - first:
+      213: -1810263044044129555
+    second: Darkness4_92
+  - first:
+      213: -1888863840452661858
+    second: Darkness4_93
+  - first:
+      213: -5636761135096671152
+    second: Darkness4_94
+  - first:
+      213: -1540271996784026101
+    second: Darkness4_95
+  - first:
+      213: -3888238415719539754
+    second: Darkness4_96
+  - first:
+      213: 4506678856886759288
+    second: Darkness4_97
+  - first:
+      213: 2575526912596380880
+    second: Darkness4_98
+  - first:
+      213: 2391077769866760040
+    second: Darkness4_99
+  - first:
+      213: 7118954087243791272
+    second: Darkness4_100
+  - first:
+      213: -6421008756176746934
+    second: Darkness4_101
+  - first:
+      213: 2010198948701288658
+    second: Darkness4_102
+  - first:
+      213: 8568797880168884906
+    second: Darkness4_103
+  - first:
+      213: 4497839862087942263
+    second: Darkness4_104
+  - first:
+      213: -7559392851857698490
+    second: Darkness4_105
+  - first:
+      213: -1312008264640863688
+    second: Darkness4_106
+  - first:
+      213: -6703042812929751069
+    second: Darkness4_107
+  - first:
+      213: 2169411187304579773
+    second: Darkness4_108
+  - first:
+      213: 1228849128261232517
+    second: Darkness4_109
+  - first:
+      213: -3702571000052824913
+    second: Darkness4_110
+  - first:
+      213: -478922321525244799
+    second: Darkness4_111
+  - first:
+      213: 4175079441720010011
+    second: Darkness4_112
+  - first:
+      213: 7517122567284973597
+    second: Darkness4_113
+  - first:
+      213: 4723425905861331261
+    second: Darkness4_114
+  - first:
+      213: -3889684852041291472
+    second: Darkness4_115
+  - first:
+      213: -8032963423315933612
+    second: Darkness4_116
+  - first:
+      213: 7698126848370088589
+    second: Darkness4_117
+  - first:
+      213: -3808669878164466841
+    second: Darkness4_118
+  - first:
+      213: 566110733199360496
+    second: Darkness4_119
+  - first:
+      213: -7266260998311418205
+    second: Darkness4_120
+  - first:
+      213: 8966509054870042957
+    second: Darkness4_121
+  - first:
+      213: -1642910223354315892
+    second: Darkness4_122
+  - first:
+      213: 791279402432774459
+    second: Darkness4_123
+  - first:
+      213: -7611866815684840303
+    second: Darkness4_124
+  - first:
+      213: -8240763328141916104
+    second: Darkness4_125
+  - first:
+      213: 3774769658277830460
+    second: Darkness4_126
+  - first:
+      213: -836807998155460373
+    second: Darkness4_127
+  - first:
+      213: 9056040867619001397
+    second: Darkness4_128
+  - first:
+      213: 1890136901431292422
+    second: Darkness4_129
+  - first:
+      213: 3433378693861450417
+    second: Darkness4_130
+  - first:
+      213: -7826890811697621652
+    second: Darkness4_131
+  - first:
+      213: -337648831478457089
+    second: Darkness4_132
+  - first:
+      213: 3800120250684664196
+    second: Darkness4_133
+  - first:
+      213: -6892970224520595748
+    second: Darkness4_134
+  - first:
+      213: -5086860596565069818
+    second: Darkness4_135
+  - first:
+      213: -2717230201413116834
+    second: Darkness4_136
+  - first:
+      213: -6823035742394709332
+    second: Darkness4_137
+  - first:
+      213: 1483544964605355654
+    second: Darkness4_138
+  - first:
+      213: -1321427214274021987
+    second: Darkness4_139
+  - first:
+      213: 1565297236994616530
+    second: Darkness4_140
+  - first:
+      213: -523193383086437678
+    second: Darkness4_141
+  - first:
+      213: -4261886685050757122
+    second: Darkness4_142
+  - first:
+      213: -4095439650820108772
+    second: Darkness4_143
+  - first:
+      213: -5742724075181869486
+    second: Darkness4_144
+  - first:
+      213: 2761471977033659336
+    second: Darkness4_145
+  - first:
+      213: 6231045759023421299
+    second: Darkness4_146
+  - first:
+      213: 7630850957547197750
+    second: Darkness4_147
+  - first:
+      213: 7935866227819514503
+    second: Darkness4_148
+  - first:
+      213: 3347350095125614326
+    second: Darkness4_149
+  - first:
+      213: -702166326713639527
+    second: Darkness4_150
+  - first:
+      213: 2495351824625653523
+    second: Darkness4_151
+  - first:
+      213: 7384873217017357935
+    second: Darkness4_152
+  - first:
+      213: -2413388890082218064
+    second: Darkness4_153
+  - first:
+      213: 4281723148036139884
+    second: Darkness4_154
+  - first:
+      213: 3078765959491101346
+    second: Darkness4_155
+  - first:
+      213: -143889490464817340
+    second: Darkness4_156
+  - first:
+      213: -5863913795195677876
+    second: Darkness4_157
+  - first:
+      213: 4740178489334129281
+    second: Darkness4_158
+  - first:
+      213: 8771385131213102143
+    second: Darkness4_159
+  - first:
+      213: -7132098941655522332
+    second: Darkness4_160
+  - first:
+      213: -5313309269203575830
+    second: Darkness4_161
+  - first:
+      213: -6973181440496800463
+    second: Darkness4_162
+  - first:
+      213: -2605683871199672309
+    second: Darkness4_163
+  - first:
+      213: -2995227198947717754
+    second: Darkness4_164
+  - first:
+      213: -1286000774667872740
+    second: Darkness4_165
+  - first:
+      213: -6929695926584323420
+    second: Darkness4_166
+  - first:
+      213: 5307632405509385734
+    second: Darkness4_167
+  - first:
+      213: 1039323299063566039
+    second: Darkness4_168
+  - first:
+      213: 3653788865654029074
+    second: Darkness4_169
+  - first:
+      213: -7597141036155790148
+    second: Darkness4_170
+  - first:
+      213: 8846721082071181891
+    second: Darkness4_171
+  - first:
+      213: -2751390134606864552
+    second: Darkness4_172
+  - first:
+      213: -5267378465778123323
+    second: Darkness4_173
+  - first:
+      213: 8624850076705795733
+    second: Darkness4_174
+  - first:
+      213: -472219793313617155
+    second: Darkness4_175
+  - first:
+      213: -918110887103728249
+    second: Darkness4_176
+  - first:
+      213: 32130433153588242
+    second: Darkness4_177
+  - first:
+      213: -2060893246284491554
+    second: Darkness4_178
+  - first:
+      213: -1753139092377509643
+    second: Darkness4_179
+  - first:
+      213: -96841248254806827
+    second: Darkness4_180
+  - first:
+      213: -7296782103719968646
+    second: Darkness4_181
+  - first:
+      213: 8001114944655000837
+    second: Darkness4_182
+  - first:
+      213: 1850439609325518253
+    second: Darkness4_183
+  - first:
+      213: 7470476160890811180
+    second: Darkness4_184
+  - first:
+      213: 5766199020848464638
+    second: Darkness4_185
+  - first:
+      213: 8091398713706558266
+    second: Darkness4_186
+  - first:
+      213: -7943618113612380428
+    second: Darkness4_187
+  - first:
+      213: 2383171299657238860
+    second: Darkness4_188
+  - first:
+      213: -8106200774307772745
+    second: Darkness4_189
+  - first:
+      213: 5120840731817350090
+    second: Darkness4_190
+  - first:
+      213: 8415794369885885547
+    second: Darkness4_191
+  - first:
+      213: -7066131936437356306
+    second: Darkness4_192
+  - first:
+      213: 1411105815070451002
+    second: Darkness4_193
+  - first:
+      213: 9209816499376267865
+    second: Darkness4_194
+  - first:
+      213: -2899287029081259527
+    second: Darkness4_195
+  - first:
+      213: -320716539267401645
+    second: Darkness4_196
+  - first:
+      213: 311321764396914066
+    second: Darkness4_197
+  - first:
+      213: 8170765590508506818
+    second: Darkness4_198
+  - first:
+      213: -6187332474582053393
+    second: Darkness4_199
+  - first:
+      213: -4012370938591880871
+    second: Darkness4_200
+  - first:
+      213: 4328687522412094040
+    second: Darkness4_201
+  - first:
+      213: -8631102614800905013
+    second: Darkness4_202
+  - first:
+      213: -6091775747311599312
+    second: Darkness4_203
+  - first:
+      213: 8367725211042371561
+    second: Darkness4_204
+  - first:
+      213: 77314825728652199
+    second: Darkness4_205
+  - first:
+      213: -8349471457165253026
+    second: Darkness4_206
+  - first:
+      213: -4204426419857434759
+    second: Darkness4_207
+  - first:
+      213: 630512380638059223
+    second: Darkness4_208
+  - first:
+      213: 3692095238445389606
+    second: Darkness4_209
+  - first:
+      213: 3750232329074092083
+    second: Darkness4_210
+  - first:
+      213: -5108764578335339374
+    second: Darkness4_211
+  - first:
+      213: 1053662746755586437
+    second: Darkness4_212
+  - first:
+      213: 7844609281976850134
+    second: Darkness4_213
+  - first:
+      213: -2673208669601047566
+    second: Darkness4_214
+  - first:
+      213: -5125565541789650420
+    second: Darkness4_215
+  - first:
+      213: -5811128938145748233
+    second: Darkness4_216
+  - first:
+      213: -2631185857635266822
+    second: Darkness4_217
+  - first:
+      213: -1600902333955904035
+    second: Darkness4_218
+  - first:
+      213: -1773948002795233687
+    second: Darkness4_219
+  - first:
+      213: 6960653253437041493
+    second: Darkness4_220
+  - first:
+      213: -6623060685621759929
+    second: Darkness4_221
+  - first:
+      213: 5803126646792131665
+    second: Darkness4_222
+  - first:
+      213: 8858128361085103002
+    second: Darkness4_223
+  - first:
+      213: 1068731585758643774
+    second: Darkness4_224
+  - first:
+      213: -2677272364301497219
+    second: Darkness4_225
+  - first:
+      213: -9143160728887589356
+    second: Darkness4_226
+  - first:
+      213: 2150211930610153497
+    second: Darkness4_227
+  - first:
+      213: 5421860552404834440
+    second: Darkness4_228
+  - first:
+      213: 6064431688480172737
+    second: Darkness4_229
+  - first:
+      213: -7696883244941056001
+    second: Darkness4_230
+  - first:
+      213: -467873656892369159
+    second: Darkness4_231
+  - first:
+      213: 8507903151443248204
+    second: Darkness4_232
+  - first:
+      213: 1920175957116499469
+    second: Darkness4_233
+  - first:
+      213: 4258387171854003001
+    second: Darkness4_234
+  - first:
+      213: -3905096748871553556
+    second: Darkness4_235
+  - first:
+      213: -1180906205304829317
+    second: Darkness4_236
+  - first:
+      213: -103675371009039622
+    second: Darkness4_237
+  - first:
+      213: -4727598435909571521
+    second: Darkness4_238
+  - first:
+      213: -2372161525781799763
+    second: Darkness4_239
+  - first:
+      213: 4531154457341771593
+    second: Darkness4_240
+  - first:
+      213: -705296545795647633
+    second: Darkness4_241
+  - first:
+      213: 8287942141293012568
+    second: Darkness4_242
+  - first:
+      213: -3224066242971637528
+    second: Darkness4_243
+  - first:
+      213: -5637696541273027178
+    second: Darkness4_244
+  - first:
+      213: 175263195958501238
+    second: Darkness4_245
+  - first:
+      213: -1456538105818680266
+    second: Darkness4_246
+  - first:
+      213: -1388082547208555471
+    second: Darkness4_247
+  - first:
+      213: 8490161064362513585
+    second: Darkness4_248
+  - first:
+      213: -4896995395721350458
+    second: Darkness4_249
+  - first:
+      213: 2446002553740846814
+    second: Darkness4_250
+  - first:
+      213: -5016190225068670527
+    second: Darkness4_251
+  - first:
+      213: -2326720680986721957
+    second: Darkness4_252
+  - first:
+      213: 1085051114431731184
+    second: Darkness4_253
+  - first:
+      213: -3838634820126222619
+    second: Darkness4_254
+  - first:
+      213: -8224409636107949443
+    second: Darkness4_255
+  - first:
+      213: -8712838047378804037
+    second: Darkness4_256
+  - first:
+      213: -1173472925698678247
+    second: Darkness4_257
+  - first:
+      213: 195119506288034629
+    second: Darkness4_258
+  - first:
+      213: 1309062735790772206
+    second: Darkness4_259
+  - first:
+      213: 987704189185671060
+    second: Darkness4_260
+  - first:
+      213: 7311563832027910838
+    second: Darkness4_261
+  - first:
+      213: 6103631034898198564
+    second: Darkness4_262
+  - first:
+      213: 4902820712148266822
+    second: Darkness4_263
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Darkness4_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174ad8eb96f34b110800000000000000
+      internalID: 1275714317853762673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1109
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae93c561524a8d10800000000000000
+      internalID: 2128586691253083810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1120
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb8cf468f611c5a0800000000000000
+      internalID: -6502891130844312634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1102
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f402e8caff25d4080800000000000000
+      internalID: -9201607205582921649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1113
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b3498bfb696bef0800000000000000
+      internalID: -92720992134874248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_5
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1131
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a54962681f6f8220800000000000000
+      internalID: 2490331269480138148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1108
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf3ebd5061a0bbf0800000000000000
+      internalID: -310570939026882595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_7
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1122
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864319067a39adb60800000000000000
+      internalID: 7771686454070162536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_8
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 1123
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38e3bd9199b6d110800000000000000
+      internalID: 1285418778728065084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_9
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1105
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76a6a51338d7a9c0800000000000000
+      internalID: -3915923637057182081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_10
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1010
+        width: 138
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22557eac3beba310800000000000000
+      internalID: 1417485153595642412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_11
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1122
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4678ed5f3d48cdca0800000000000000
+      internalID: -5990767358411634844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_12
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1120
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878ce8d08db6fc160800000000000000
+      internalID: 7047970517542684792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_13
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 1125
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf00a61afd6d880e0800000000000000
+      internalID: -2267326156406914820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_14
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1129
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3d2a2d890104090800000000000000
+      internalID: -8052417885183487024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_15
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1105
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfee66f554567380800000000000000
+      internalID: -8973892479305715753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_16
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1115
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1786680f410d9c910800000000000000
+      internalID: 1858245109620303985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_17
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1117
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48eaaf0807715e0c0800000000000000
+      internalID: -4547202476792959356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_18
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1121
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc4e93507f4c72a0800000000000000
+      internalID: -6738423598595289930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_19
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1118
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ae9c4ac9c434710800000000000000
+      internalID: 1676267721975261714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_20
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1127
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9187a3e7e5f891cb0800000000000000
+      internalID: -4892721884153874407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_21
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1127
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16bdf9c8f5c6e060800000000000000
+      internalID: 6982485944615941661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_22
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1124
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de51ad1d8a40e990800000000000000
+      internalID: -7358799821175431464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_23
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1114
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83a4f2bf69a71760800000000000000
+      internalID: 7428592407579763594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_24
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1103
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e6c85d472c2f8a0800000000000000
+      internalID: -6272737523918934496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_25
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1102
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b74527f062e8a0800000000000000
+      internalID: -6277348316002405332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_26
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1123
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2096d72c6cef18150800000000000000
+      internalID: 5873255518687815938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_27
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1116
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472603650d38d43c0800000000000000
+      internalID: -4373694732284435852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_28
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1010
+        width: 103
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89e70111e464df00800000000000000
+      internalID: 1140647523447728524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_29
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1119
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f1b0958cd7b0c00800000000000000
+      internalID: 867925652639784797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_30
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1116
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070366d60c990bbb0800000000000000
+      internalID: -4922265340967767952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_31
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1101
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e495390920d84b0800000000000000
+      internalID: -5436686355195670912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_32
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1017
+        width: 134
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f301438b0da33b0800000000000000
+      internalID: -5531879702705193170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_33
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1101
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d2873f8663adb30800000000000000
+      internalID: 4312819417549909313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_34
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1116
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea64ea1049a71400800000000000000
+      internalID: 294890393410235106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_35
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1103
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05dace980567c5f0800000000000000
+      internalID: -736508926353550065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_36
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1109
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311d088fbfed193f0800000000000000
+      internalID: -895689677082668781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_37
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 1107
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4d0e8ecd8872430800000000000000
+      internalID: 3758122896445199525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_38
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1099
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c6e72c6da127dc0800000000000000
+      internalID: -3642819638900921290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_39
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1108
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfa437dbad2ee0c0800000000000000
+      internalID: -4544644757897039951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_40
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1110
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df3f980c274d2fe0800000000000000
+      internalID: -1212234470244007983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_41
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1026
+        width: 83
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4437027b315ad660800000000000000
+      internalID: 7411325452549567566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_42
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1100
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2367b0e5fc8143210800000000000000
+      internalID: 1311700670386763314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_43
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1113
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112f5acbfeec3dc90800000000000000
+      internalID: -7146140654649347567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_44
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2ea18b79de6fb50800000000000000
+      internalID: 6626745137606877861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_45
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1098
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813b8b9449aca2ed0800000000000000
+      internalID: -2437913510026890472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_46
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1102
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd574005cf5b3940800000000000000
+      internalID: 5276916688112541150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_47
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1109
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7140143fab4631a0800000000000000
+      internalID: -6830188568995937921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_48
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1108
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716fce6ad59bb7530800000000000000
+      internalID: 3853877718029235735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_49
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1098
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dc2075b946fa1e0800000000000000
+      internalID: -2184416675908891259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_50
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1103
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d8439b5f070c790800000000000000
+      internalID: -7511879977777459867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_51
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1108
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cf5fc8a75e8f640800000000000000
+      internalID: 5114089691392900113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_52
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1075
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feb56d25104bfeb0800000000000000
+      internalID: -4685080527648735495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_53
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 1100
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1798021ffdd89e4b0800000000000000
+      internalID: -5410637484346275471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_54
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1105
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250fab895996e49b0800000000000000
+      internalID: -5094018037276020654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_55
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1091
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30085aa8adcffb550800000000000000
+      internalID: 6178935229334781955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_56
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 1102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86c1ed779f7e4650800000000000000
+      internalID: 6219048424073971339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_57
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1083
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d25145b71dbbf80800000000000000
+      internalID: -8089641978019107450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_58
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1099
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da22fe914d0f63c0800000000000000
+      internalID: -4364254938408015146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_59
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1103
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89c8d5f488695190800000000000000
+      internalID: -7973226745013155445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_60
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 1024
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dcf22facb93aff0800000000000000
+      internalID: -26005876885172898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_61
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1099
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2877b31c1346f9800800000000000000
+      internalID: 621325438458492802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_62
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1074
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d642042d9bef6dc30800000000000000
+      internalID: 4383971361341580397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_63
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1095
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e6df6f27d9d49e0800000000000000
+      internalID: -1635477972569985411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_64
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1090
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b3c2dad0e43cd00800000000000000
+      internalID: 991722163598539563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_65
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1096
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c54ea2c2190b4250800000000000000
+      internalID: 5929843310543652296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_66
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1085
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db25d97e5c68ea10800000000000000
+      internalID: 1938918792609737689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_67
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1083
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369b060f16f4b80e0800000000000000
+      internalID: -2266630705387619997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_68
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1093
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240652396c92612e0800000000000000
+      internalID: -2155489438801239998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_69
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1092
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d971ed22e629d1f00800000000000000
+      internalID: 1089187686622566301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_70
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1084
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff27c552f4fe5b80800000000000000
+      internalID: -8404010532968386562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_71
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1077
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466f7a693728387d0800000000000000
+      internalID: -2917344700645509532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_72
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1095
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7ce73e425f7d330800000000000000
+      internalID: 3735723954711480228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_73
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1078
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070e9f3839e42cf40800000000000000
+      internalID: 5747242469959524464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_74
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1086
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a616eb0637162c0800000000000000
+      internalID: -4440140898262488470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_75
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1079
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995827e6fd04c8350800000000000000
+      internalID: 6020258130262394265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_76
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1085
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4236df5be195778a0800000000000000
+      internalID: -6307474764671917276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_77
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1081
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4da0404e9664560800000000000000
+      internalID: 7297636674241746091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_78
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1068
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a045bf03c806ae30800000000000000
+      internalID: 4514305310360682661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_79
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1074
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eea6f849605846a0800000000000000
+      internalID: -6464828851964432670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_80
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1067
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec1b6838cd2039d0800000000000000
+      internalID: -2796685030633825047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_81
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1082
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04b87ab064bdf0a0800000000000000
+      internalID: -6846117530994953202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_82
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1073
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43bb2e08a28fad20800000000000000
+      internalID: 3291993510934983502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_83
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1079
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31af912706d3968f0800000000000000
+      internalID: -546838395308344813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_84
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1060
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12a3f641b9557590800000000000000
+      internalID: -7677131371848687077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_85
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1076
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e9758c0c575f380800000000000000
+      internalID: -8938108414591525228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_86
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1065
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acf357e128610ab0800000000000000
+      internalID: -5043635612853994327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_87
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1085
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d870fc59ec2da8fc0800000000000000
+      internalID: -3491746776353929331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_88
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1058
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312f2da5a0a1e6740800000000000000
+      internalID: 5147080055906824723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_89
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1077
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 888ec5f006fd859a0800000000000000
+      internalID: -6243995279681591160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_90
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1059
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928009cabc3ae95c0800000000000000
+      internalID: -4206744906748655575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_91
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1062
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13e468ab56954d10800000000000000
+      internalID: 2109257320904319771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_92
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1074
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea7bb54a57a0e6e0800000000000000
+      internalID: -1810263044044129555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_93
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1070
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d2db0485869c5e0800000000000000
+      internalID: -1888863840452661858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_94
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1072
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054d5dacc9336c1b0800000000000000
+      internalID: -5636761135096671152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_95
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1071
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ed43697cadf9ae0800000000000000
+      internalID: -1540271996784026101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_96
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1073
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db520df2c33a0ac0800000000000000
+      internalID: -3888238415719539754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_97
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1058
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87faf7dfa80fa8e30800000000000000
+      internalID: 4506678856886759288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_98
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1069
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc04cec41c1eb320800000000000000
+      internalID: 2575526912596380880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_99
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1046
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fcd3f2090de2120800000000000000
+      internalID: 2391077769866760040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_100
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1055
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab3b76460b9bc260800000000000000
+      internalID: 7118954087243791272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_101
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1062
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4689646e8ef3e6a0800000000000000
+      internalID: -6421008756176746934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_102
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1055
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d834391b49a5eb10800000000000000
+      internalID: 2010198948701288658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_103
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1069
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa2697c54c7ae670800000000000000
+      internalID: 8568797880168884906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_104
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1056
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770085426898b6e30800000000000000
+      internalID: 4497839862087942263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_105
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1053
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641156ba044a71790800000000000000
+      internalID: -7559392851857698490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_106
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1043
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83264b34f6fcacde0800000000000000
+      internalID: -1312008264640863688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_107
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1058
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7461d63120af2a0800000000000000
+      internalID: -6703042812929751069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_108
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1044
+        width: 44
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db24c071bfb4b1e10800000000000000
+      internalID: 2169411187304579773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_109
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1057
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5872f8c75cfbd0110800000000000000
+      internalID: 1228849128261232517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_110
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1057
+        width: 24
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa44032ea43dd9cc0800000000000000
+      internalID: -3702571000052824913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_111
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1055
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c7b7e9fa68a59f0800000000000000
+      internalID: -478922321525244799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_112
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1056
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15e1c8b1acd0f930800000000000000
+      internalID: 4175079441720010011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_113
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1051
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10e714c52f225860800000000000000
+      internalID: 7517122567284973597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_114
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1017
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d390eb9e5dafc8140800000000000000
+      internalID: 4723425905861331261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_115
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1040
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0396cd94c30150ac0800000000000000
+      internalID: -3889684852041291472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_116
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1042
+        width: 35
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4564c83b35e258090800000000000000
+      internalID: -8032963423315933612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_117
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1036
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a1ff8059d35da60800000000000000
+      internalID: 7698126848370088589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_118
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1050
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763d64dcce2e42bc0800000000000000
+      internalID: -3808669878164466841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_119
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1042
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f142e366ba3bd700800000000000000
+      internalID: 566110733199360496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_120
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1043
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a66f5ece1e092b90800000000000000
+      internalID: -7266260998311418205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_121
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1021
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d493ad29a707f6c70800000000000000
+      internalID: 8966509054870042957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_122
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1022
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bbb1b3bd53339e0800000000000000
+      internalID: -1642910223354315892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_123
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1023
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31c6149c603bfa00800000000000000
+      internalID: 791279402432774459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_124
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1033
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1947585e5773d5690800000000000000
+      internalID: -7611866815684840303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_125
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1026
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838090c1a6de2ad80800000000000000
+      internalID: -8240763328141916104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_126
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 1026
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f929e210da26430800000000000000
+      internalID: 3774769658277830460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_127
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1013
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0fcbc2f8f0364f0800000000000000
+      internalID: -836807998155460373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_128
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 1036
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534d9d920358dad70800000000000000
+      internalID: 9056040867619001397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_129
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1029
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6027baa5f7d1b3a10800000000000000
+      internalID: 1890136901431292422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_130
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1018
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2a1033bbfc5af20800000000000000
+      internalID: 3433378693861450417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_131
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1020
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c659ef0864c416390800000000000000
+      internalID: -7826890811697621652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_132
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1014
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc96ec3d2e605bf0800000000000000
+      internalID: -337648831478457089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_133
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1021
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489e3ddeb3dbcb430800000000000000
+      internalID: 3800120250684664196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_134
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1019
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6fa10f9104750a0800000000000000
+      internalID: -6892970224520595748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_135
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1019
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600becf1d37d769b0800000000000000
+      internalID: -5086860596565069818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_136
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1018
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5cdecf37857a4ad0800000000000000
+      internalID: -2717230201413116834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_137
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1014
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa05cc6425bf41a0800000000000000
+      internalID: -6823035742394709332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_138
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1022
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6862f9ff84c969410800000000000000
+      internalID: 1483544964605355654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_139
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1023
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95b9a823f859ade0800000000000000
+      internalID: -1321427214274021987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_140
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1023
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dce6f23b8d09b510800000000000000
+      internalID: 1565297236994616530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_141
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1019
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da4c4cd36e3db8f0800000000000000
+      internalID: -523193383086437678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_142
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1017
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff1590f3acbad4c0800000000000000
+      internalID: -4261886685050757122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_143
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1009
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e41dd06531a27c0800000000000000
+      internalID: -4095439650820108772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_144
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1026
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25673bf31eebd40b0800000000000000
+      internalID: -5742724075181869486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_145
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1025
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c37948d128b25620800000000000000
+      internalID: 2761471977033659336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_146
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1012
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3779bc5ba1f197650800000000000000
+      internalID: 6231045759023421299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_147
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1014
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635dc82148a36e960800000000000000
+      internalID: 7630850957547197750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_148
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a8336c94cd12e60800000000000000
+      internalID: 7935866227819514503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_149
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1014
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe05de2d2d247e20800000000000000
+      internalID: 3347350095125614326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_150
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1019
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d1ef232776146f0800000000000000
+      internalID: -702166326713639527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_151
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1011
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3175f68734541a220800000000000000
+      internalID: 2495351824625653523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_152
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1006
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66ad9b60175c7660800000000000000
+      internalID: 7384873217017357935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_153
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1013
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf66c5579be18ed0800000000000000
+      internalID: -2413388890082218064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_154
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1015
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6be241848cbb6b30800000000000000
+      internalID: 4281723148036139884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_155
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1015
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a228020459f9ba20800000000000000
+      internalID: 3078765959491101346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_156
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1011
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fbee1554dc00ef0800000000000000
+      internalID: -143889490464817340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_157
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1015
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4359dbb8713f9ea0800000000000000
+      internalID: -5863913795195677876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_158
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1006
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18265b4b83f78c140800000000000000
+      internalID: 4740178489334129281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_159
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1010
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c9916dd483ab970800000000000000
+      internalID: 8771385131213102143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_160
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1018
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3eeafccc1b50d90800000000000000
+      internalID: -7132098941655522332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_161
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1012
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb945bee555346b0800000000000000
+      internalID: -5313309269203575830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_162
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1008
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13d67d4ec684a3f90800000000000000
+      internalID: -6973181440496800463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_163
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 996
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08cd2c1350c6dbd0800000000000000
+      internalID: -2605683871199672309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_164
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1008
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d02216bb0de66d0800000000000000
+      internalID: -2995227198947717754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_165
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1003
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c165b05eb15372ee0800000000000000
+      internalID: -1286000774667872740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_166
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1005
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a258761546c4df90800000000000000
+      internalID: -6929695926584323420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_167
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1018
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e2db04d8f78a940800000000000000
+      internalID: 5307632405509385734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_168
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1015
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de887fa80b6c6e00800000000000000
+      internalID: 1039323299063566039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_169
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1005
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bf59d5d9dd4b230800000000000000
+      internalID: 3653788865654029074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_170
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1011
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc146f9a78819690800000000000000
+      internalID: -7597141036155790148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_171
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1005
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aefc3c3fdd5ca70800000000000000
+      internalID: 8846721082071181891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_172
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 999
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f5e34004911d9d0800000000000000
+      internalID: -2751390134606864552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_173
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1007
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdb0c1713386e6b0800000000000000
+      internalID: -5267378465778123323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_174
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1000
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eac07c27f91b770800000000000000
+      internalID: 8624850076705795733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_175
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1009
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa22a399965279f0800000000000000
+      internalID: -472219793313617155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_176
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 998
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78573c533073243f0800000000000000
+      internalID: -918110887103728249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_177
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1003
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c599e6576227000800000000000000
+      internalID: 32130433153588242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_178
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 999
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed41637f28c3663e0800000000000000
+      internalID: -2060893246284491554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_179
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1001
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0ecf4b8499ba7e0800000000000000
+      internalID: -1753139092377509643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_180
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 998
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4ba26d563f7aef0800000000000000
+      internalID: -96841248254806827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_181
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 990
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a700850365f9cba90800000000000000
+      internalID: -7296782103719968646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_182
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 991
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5050b3386aba90f60800000000000000
+      internalID: 8001114944655000837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_183
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1009
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadf82845051ea910800000000000000
+      internalID: 1850439609325518253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_184
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 983
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23bbe0fc767ca760800000000000000
+      internalID: 7470476160890811180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_185
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1001
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2c0e57577a50050800000000000000
+      internalID: 5766199020848464638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_186
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 998
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a333882924c6a4070800000000000000
+      internalID: 8091398713706558266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_187
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 996
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f686caa96992c190800000000000000
+      internalID: -7943618113612380428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_188
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 995
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49c9f2aba9b21120800000000000000
+      internalID: 2383171299657238860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_189
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 992
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b68361285df08f80800000000000000
+      internalID: -8106200774307772745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_190
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 1003
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac31353a381e01740800000000000000
+      internalID: 5120840731817350090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_191
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 995
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64d7cff368eac470800000000000000
+      internalID: 8415794369885885547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_192
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 991
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8bb98117e00fd90800000000000000
+      internalID: -7066131936437356306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_193
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 980
+        width: 6
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3523cf2341459310800000000000000
+      internalID: 1411105815070451002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_194
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 976
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952aadb7f47dfcf70800000000000000
+      internalID: 9209816499376267865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_195
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 993
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1c6b1eec9a3c7d0800000000000000
+      internalID: -2899287029081259527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_196
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 984
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358bf5bb1069c8bf0800000000000000
+      internalID: -320716539267401645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_197
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 984
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295d9b9ce79025400800000000000000
+      internalID: 311321764396914066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_198
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 970
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce8e359304646170800000000000000
+      internalID: 8170765590508506818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_199
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 981
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed4c4175ed222aa0800000000000000
+      internalID: -6187332474582053393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_200
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 984
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959512ac3e13158c0800000000000000
+      internalID: -4012370938591880871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_201
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 989
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852e9050e56921c30800000000000000
+      internalID: 4328687522412094040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_202
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 980
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccc8d0c6e9283880800000000000000
+      internalID: -8631102614800905013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_203
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 988
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0310722cb3aa57ba0800000000000000
+      internalID: -6091775747311599312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_204
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 992
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7d24eceb1202470800000000000000
+      internalID: 8367725211042371561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_205
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 992
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a37d63ac6da21100800000000000000
+      internalID: 77314825728652199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_206
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 989
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56e66572f7b02c80800000000000000
+      internalID: -8349471457165253026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_207
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 986
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97751287270e6a5c0800000000000000
+      internalID: -4204426419857434759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_208
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 975
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dada6a6ba700c800800000000000000
+      internalID: 630512380638059223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_209
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 963
+        width: 23
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627d27cce05fc3330800000000000000
+      internalID: 3692095238445389606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_210
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 995
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338a5a70f608b0430800000000000000
+      internalID: 3750232329074092083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_211
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 980
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c4933fea50a19b0800000000000000
+      internalID: -5108764578335339374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_212
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 984
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589dd658fac5f9e00800000000000000
+      internalID: 1053662746755586437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_213
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 973
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d656f55496addc60800000000000000
+      internalID: 7844609281976850134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_214
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 981
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb5fe5d0ead6ead0800000000000000
+      internalID: -2673208669601047566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_215
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 988
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0235a0db455ed8b0800000000000000
+      internalID: -5125565541789650420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_216
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 979
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa64d9f409ba5fa0800000000000000
+      internalID: -5811128938145748233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_217
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 965
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe4e9137662c7bd0800000000000000
+      internalID: -2631185857635266822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_218
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 978
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddde6782fc378c9e0800000000000000
+      internalID: -1600902333955904035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_219
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 975
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e5063b0bba167e0800000000000000
+      internalID: -1773948002795233687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_220
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 969
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b28cf3145399060800000000000000
+      internalID: 6960653253437041493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_221
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 977
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740f8ab95692614a0800000000000000
+      internalID: -6623060685621759929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_222
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 968
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15416a060f8d88050800000000000000
+      internalID: 5803126646792131665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_223
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 976
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b6a41efc46eea70800000000000000
+      internalID: 8858128361085103002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_224
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 967
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36426107b5e4de00800000000000000
+      internalID: 1068731585758643774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_225
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 966
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cc6de28fa68dad0800000000000000
+      internalID: -2677272364301497219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_226
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 962
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4168a5672c7fc1180800000000000000
+      internalID: -9143160728887589356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_227
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 962
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91833dbcb5617dd10800000000000000
+      internalID: 2150211930610153497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_228
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 963
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8881bc732715e3b40800000000000000
+      internalID: 5421860552404834440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_229
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 807
+        width: 168
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caab7c6d70392450800000000000000
+      internalID: 6064431688480172737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_230
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 807
+        width: 168
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7e1a3f77d2f2590800000000000000
+      internalID: -7696883244941056001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_231
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 807
+        width: 168
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6da215367c189f0800000000000000
+      internalID: -467873656892369159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_232
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 806
+        width: 168
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c448335e6d4221670800000000000000
+      internalID: 8507903151443248204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_233
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 820
+        width: 130
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06bc260cd5d5aa10800000000000000
+      internalID: 1920175957116499469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_234
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 628
+        width: 130
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b20762294d81b30800000000000000
+      internalID: 4258387171854003001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_235
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 628
+        width: 130
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced6afd623f4ec9c0800000000000000
+      internalID: -3905096748871553556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_236
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 628
+        width: 130
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a40cf10149c9fe0800000000000000
+      internalID: -1180906205304829317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_237
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 634
+        width: 136
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2ac03accbaf8ef0800000000000000
+      internalID: -103675371009039622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_238
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 633
+        width: 137
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ceaea3542346eb0800000000000000
+      internalID: -4727598435909571521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_239
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 442
+        width: 138
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac5de919a3641fd0800000000000000
+      internalID: -2372161525781799763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_240
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 487
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fb84cc8f4e1ee30800000000000000
+      internalID: 4531154457341771593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_241
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 480
+        width: 52
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f675a8647884636f0800000000000000
+      internalID: -705296545795647633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_242
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 486
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856a2c2577fa40370800000000000000
+      internalID: 8287942141293012568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_243
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 443
+        width: 140
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8e85775d0d143d0800000000000000
+      internalID: -3224066242971637528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_244
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 448
+        width: 137
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d09f19dd0e2c1b0800000000000000
+      internalID: -5637696541273027178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_245
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 498
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f5e49b2f8ae6200800000000000000
+      internalID: 175263195958501238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_246
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 435
+        width: 124
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6347bd05f4659cbe0800000000000000
+      internalID: -1456538105818680266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_247
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 450
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134f6b6174a8cbce0800000000000000
+      internalID: -1388082547208555471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_248
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 452
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b41e27518c13d570800000000000000
+      internalID: 8490161064362513585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_249
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 472
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c23e4b02a06a0cb0800000000000000
+      internalID: -4896995395721350458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_250
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 460
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6eb67fc52f1f120800000000000000
+      internalID: 2446002553740846814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_251
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 477
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1cef43199e26ab0800000000000000
+      internalID: -5016190225068670527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_252
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 452
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b514b3e3ed3d5bfd0800000000000000
+      internalID: -2326720680986721957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_253
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 445
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f558de5d30ee0f00800000000000000
+      internalID: 1085051114431731184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_254
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 264
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e65ee318fd6abac0800000000000000
+      internalID: -3838634820126222619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_255
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 287
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a6c70c2070ddd80800000000000000
+      internalID: -8224409636107949443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_256
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 292
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb27a7065f7c51780800000000000000
+      internalID: -8712838047378804037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_257
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 259
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9122136679cf6bfe0800000000000000
+      internalID: -1173472925698678247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_258
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 255
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5434c0d382435b200800000000000000
+      internalID: 195119506288034629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_259
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 198
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef828b5f99ba2210800000000000000
+      internalID: 1309062735790772206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_260
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 208
+        width: 159
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fb39b1ab705bd00800000000000000
+      internalID: 987704189185671060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_261
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 218
+        width: 139
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b21e902194e77560800000000000000
+      internalID: 7311563832027910838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_262
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 223
+        width: 130
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420382b761474b450800000000000000
+      internalID: 6103631034898198564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Darkness4_263
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 34
+        width: 124
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f660126715a0440800000000000000
+      internalID: 4902820712148266822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Darkness4_0: 1275714317853762673
+      Darkness4_1: 2128586691253083810
+      Darkness4_10: 1417485153595642412
+      Darkness4_100: 7118954087243791272
+      Darkness4_101: -6421008756176746934
+      Darkness4_102: 2010198948701288658
+      Darkness4_103: 8568797880168884906
+      Darkness4_104: 4497839862087942263
+      Darkness4_105: -7559392851857698490
+      Darkness4_106: -1312008264640863688
+      Darkness4_107: -6703042812929751069
+      Darkness4_108: 2169411187304579773
+      Darkness4_109: 1228849128261232517
+      Darkness4_11: -5990767358411634844
+      Darkness4_110: -3702571000052824913
+      Darkness4_111: -478922321525244799
+      Darkness4_112: 4175079441720010011
+      Darkness4_113: 7517122567284973597
+      Darkness4_114: 4723425905861331261
+      Darkness4_115: -3889684852041291472
+      Darkness4_116: -8032963423315933612
+      Darkness4_117: 7698126848370088589
+      Darkness4_118: -3808669878164466841
+      Darkness4_119: 566110733199360496
+      Darkness4_12: 7047970517542684792
+      Darkness4_120: -7266260998311418205
+      Darkness4_121: 8966509054870042957
+      Darkness4_122: -1642910223354315892
+      Darkness4_123: 791279402432774459
+      Darkness4_124: -7611866815684840303
+      Darkness4_125: -8240763328141916104
+      Darkness4_126: 3774769658277830460
+      Darkness4_127: -836807998155460373
+      Darkness4_128: 9056040867619001397
+      Darkness4_129: 1890136901431292422
+      Darkness4_13: -2267326156406914820
+      Darkness4_130: 3433378693861450417
+      Darkness4_131: -7826890811697621652
+      Darkness4_132: -337648831478457089
+      Darkness4_133: 3800120250684664196
+      Darkness4_134: -6892970224520595748
+      Darkness4_135: -5086860596565069818
+      Darkness4_136: -2717230201413116834
+      Darkness4_137: -6823035742394709332
+      Darkness4_138: 1483544964605355654
+      Darkness4_139: -1321427214274021987
+      Darkness4_14: -8052417885183487024
+      Darkness4_140: 1565297236994616530
+      Darkness4_141: -523193383086437678
+      Darkness4_142: -4261886685050757122
+      Darkness4_143: -4095439650820108772
+      Darkness4_144: -5742724075181869486
+      Darkness4_145: 2761471977033659336
+      Darkness4_146: 6231045759023421299
+      Darkness4_147: 7630850957547197750
+      Darkness4_148: 7935866227819514503
+      Darkness4_149: 3347350095125614326
+      Darkness4_15: -8973892479305715753
+      Darkness4_150: -702166326713639527
+      Darkness4_151: 2495351824625653523
+      Darkness4_152: 7384873217017357935
+      Darkness4_153: -2413388890082218064
+      Darkness4_154: 4281723148036139884
+      Darkness4_155: 3078765959491101346
+      Darkness4_156: -143889490464817340
+      Darkness4_157: -5863913795195677876
+      Darkness4_158: 4740178489334129281
+      Darkness4_159: 8771385131213102143
+      Darkness4_16: 1858245109620303985
+      Darkness4_160: -7132098941655522332
+      Darkness4_161: -5313309269203575830
+      Darkness4_162: -6973181440496800463
+      Darkness4_163: -2605683871199672309
+      Darkness4_164: -2995227198947717754
+      Darkness4_165: -1286000774667872740
+      Darkness4_166: -6929695926584323420
+      Darkness4_167: 5307632405509385734
+      Darkness4_168: 1039323299063566039
+      Darkness4_169: 3653788865654029074
+      Darkness4_17: -4547202476792959356
+      Darkness4_170: -7597141036155790148
+      Darkness4_171: 8846721082071181891
+      Darkness4_172: -2751390134606864552
+      Darkness4_173: -5267378465778123323
+      Darkness4_174: 8624850076705795733
+      Darkness4_175: -472219793313617155
+      Darkness4_176: -918110887103728249
+      Darkness4_177: 32130433153588242
+      Darkness4_178: -2060893246284491554
+      Darkness4_179: -1753139092377509643
+      Darkness4_18: -6738423598595289930
+      Darkness4_180: -96841248254806827
+      Darkness4_181: -7296782103719968646
+      Darkness4_182: 8001114944655000837
+      Darkness4_183: 1850439609325518253
+      Darkness4_184: 7470476160890811180
+      Darkness4_185: 5766199020848464638
+      Darkness4_186: 8091398713706558266
+      Darkness4_187: -7943618113612380428
+      Darkness4_188: 2383171299657238860
+      Darkness4_189: -8106200774307772745
+      Darkness4_19: 1676267721975261714
+      Darkness4_190: 5120840731817350090
+      Darkness4_191: 8415794369885885547
+      Darkness4_192: -7066131936437356306
+      Darkness4_193: 1411105815070451002
+      Darkness4_194: 9209816499376267865
+      Darkness4_195: -2899287029081259527
+      Darkness4_196: -320716539267401645
+      Darkness4_197: 311321764396914066
+      Darkness4_198: 8170765590508506818
+      Darkness4_199: -6187332474582053393
+      Darkness4_2: -6502891130844312634
+      Darkness4_20: -4892721884153874407
+      Darkness4_200: -4012370938591880871
+      Darkness4_201: 4328687522412094040
+      Darkness4_202: -8631102614800905013
+      Darkness4_203: -6091775747311599312
+      Darkness4_204: 8367725211042371561
+      Darkness4_205: 77314825728652199
+      Darkness4_206: -8349471457165253026
+      Darkness4_207: -4204426419857434759
+      Darkness4_208: 630512380638059223
+      Darkness4_209: 3692095238445389606
+      Darkness4_21: 6982485944615941661
+      Darkness4_210: 3750232329074092083
+      Darkness4_211: -5108764578335339374
+      Darkness4_212: 1053662746755586437
+      Darkness4_213: 7844609281976850134
+      Darkness4_214: -2673208669601047566
+      Darkness4_215: -5125565541789650420
+      Darkness4_216: -5811128938145748233
+      Darkness4_217: -2631185857635266822
+      Darkness4_218: -1600902333955904035
+      Darkness4_219: -1773948002795233687
+      Darkness4_22: -7358799821175431464
+      Darkness4_220: 6960653253437041493
+      Darkness4_221: -6623060685621759929
+      Darkness4_222: 5803126646792131665
+      Darkness4_223: 8858128361085103002
+      Darkness4_224: 1068731585758643774
+      Darkness4_225: -2677272364301497219
+      Darkness4_226: -9143160728887589356
+      Darkness4_227: 2150211930610153497
+      Darkness4_228: 5421860552404834440
+      Darkness4_229: 6064431688480172737
+      Darkness4_23: 7428592407579763594
+      Darkness4_230: -7696883244941056001
+      Darkness4_231: -467873656892369159
+      Darkness4_232: 8507903151443248204
+      Darkness4_233: 1920175957116499469
+      Darkness4_234: 4258387171854003001
+      Darkness4_235: -3905096748871553556
+      Darkness4_236: -1180906205304829317
+      Darkness4_237: -103675371009039622
+      Darkness4_238: -4727598435909571521
+      Darkness4_239: -2372161525781799763
+      Darkness4_24: -6272737523918934496
+      Darkness4_240: 4531154457341771593
+      Darkness4_241: -705296545795647633
+      Darkness4_242: 8287942141293012568
+      Darkness4_243: -3224066242971637528
+      Darkness4_244: -5637696541273027178
+      Darkness4_245: 175263195958501238
+      Darkness4_246: -1456538105818680266
+      Darkness4_247: -1388082547208555471
+      Darkness4_248: 8490161064362513585
+      Darkness4_249: -4896995395721350458
+      Darkness4_25: -6277348316002405332
+      Darkness4_250: 2446002553740846814
+      Darkness4_251: -5016190225068670527
+      Darkness4_252: -2326720680986721957
+      Darkness4_253: 1085051114431731184
+      Darkness4_254: -3838634820126222619
+      Darkness4_255: -8224409636107949443
+      Darkness4_256: -8712838047378804037
+      Darkness4_257: -1173472925698678247
+      Darkness4_258: 195119506288034629
+      Darkness4_259: 1309062735790772206
+      Darkness4_26: 5873255518687815938
+      Darkness4_260: 987704189185671060
+      Darkness4_261: 7311563832027910838
+      Darkness4_262: 6103631034898198564
+      Darkness4_263: 4902820712148266822
+      Darkness4_27: -4373694732284435852
+      Darkness4_28: 1140647523447728524
+      Darkness4_29: 867925652639784797
+      Darkness4_3: -9201607205582921649
+      Darkness4_30: -4922265340967767952
+      Darkness4_31: -5436686355195670912
+      Darkness4_32: -5531879702705193170
+      Darkness4_33: 4312819417549909313
+      Darkness4_34: 294890393410235106
+      Darkness4_35: -736508926353550065
+      Darkness4_36: -895689677082668781
+      Darkness4_37: 3758122896445199525
+      Darkness4_38: -3642819638900921290
+      Darkness4_39: -4544644757897039951
+      Darkness4_4: -92720992134874248
+      Darkness4_40: -1212234470244007983
+      Darkness4_41: 7411325452549567566
+      Darkness4_42: 1311700670386763314
+      Darkness4_43: -7146140654649347567
+      Darkness4_44: 6626745137606877861
+      Darkness4_45: -2437913510026890472
+      Darkness4_46: 5276916688112541150
+      Darkness4_47: -6830188568995937921
+      Darkness4_48: 3853877718029235735
+      Darkness4_49: -2184416675908891259
+      Darkness4_5: 2490331269480138148
+      Darkness4_50: -7511879977777459867
+      Darkness4_51: 5114089691392900113
+      Darkness4_52: -4685080527648735495
+      Darkness4_53: -5410637484346275471
+      Darkness4_54: -5094018037276020654
+      Darkness4_55: 6178935229334781955
+      Darkness4_56: 6219048424073971339
+      Darkness4_57: -8089641978019107450
+      Darkness4_58: -4364254938408015146
+      Darkness4_59: -7973226745013155445
+      Darkness4_6: -310570939026882595
+      Darkness4_60: -26005876885172898
+      Darkness4_61: 621325438458492802
+      Darkness4_62: 4383971361341580397
+      Darkness4_63: -1635477972569985411
+      Darkness4_64: 991722163598539563
+      Darkness4_65: 5929843310543652296
+      Darkness4_66: 1938918792609737689
+      Darkness4_67: -2266630705387619997
+      Darkness4_68: -2155489438801239998
+      Darkness4_69: 1089187686622566301
+      Darkness4_7: 7771686454070162536
+      Darkness4_70: -8404010532968386562
+      Darkness4_71: -2917344700645509532
+      Darkness4_72: 3735723954711480228
+      Darkness4_73: 5747242469959524464
+      Darkness4_74: -4440140898262488470
+      Darkness4_75: 6020258130262394265
+      Darkness4_76: -6307474764671917276
+      Darkness4_77: 7297636674241746091
+      Darkness4_78: 4514305310360682661
+      Darkness4_79: -6464828851964432670
+      Darkness4_8: 1285418778728065084
+      Darkness4_80: -2796685030633825047
+      Darkness4_81: -6846117530994953202
+      Darkness4_82: 3291993510934983502
+      Darkness4_83: -546838395308344813
+      Darkness4_84: -7677131371848687077
+      Darkness4_85: -8938108414591525228
+      Darkness4_86: -5043635612853994327
+      Darkness4_87: -3491746776353929331
+      Darkness4_88: 5147080055906824723
+      Darkness4_89: -6243995279681591160
+      Darkness4_9: -3915923637057182081
+      Darkness4_90: -4206744906748655575
+      Darkness4_91: 2109257320904319771
+      Darkness4_92: -1810263044044129555
+      Darkness4_93: -1888863840452661858
+      Darkness4_94: -5636761135096671152
+      Darkness4_95: -1540271996784026101
+      Darkness4_96: -3888238415719539754
+      Darkness4_97: 4506678856886759288
+      Darkness4_98: 2575526912596380880
+      Darkness4_99: 2391077769866760040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

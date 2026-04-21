@@ -1,0 +1,4966 @@
+fileFormatVersion: 2
+guid: 99096ac57444d3a449db44dce7c1da04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4179861397644083694
+    second: States_0
+  - first:
+      213: 1074388434714823030
+    second: States_1
+  - first:
+      213: 3429181742222376488
+    second: States_2
+  - first:
+      213: -2834673234334259395
+    second: States_3
+  - first:
+      213: 896580270945036823
+    second: States_4
+  - first:
+      213: 3292823904829059123
+    second: States_5
+  - first:
+      213: 7129694410216570913
+    second: States_6
+  - first:
+      213: 3130305614762099679
+    second: States_7
+  - first:
+      213: 9043731242496515376
+    second: States_8
+  - first:
+      213: 3156991476203463041
+    second: States_9
+  - first:
+      213: 8277548121826344282
+    second: States_10
+  - first:
+      213: 8902504281272276254
+    second: States_11
+  - first:
+      213: 3597510427567222636
+    second: States_12
+  - first:
+      213: 8556571929473497836
+    second: States_13
+  - first:
+      213: 2669924131214530098
+    second: States_14
+  - first:
+      213: -2110542043924076045
+    second: States_15
+  - first:
+      213: 533270850977002564
+    second: States_16
+  - first:
+      213: -5107999723215009766
+    second: States_17
+  - first:
+      213: 1629901013924822890
+    second: States_18
+  - first:
+      213: -165426084416685347
+    second: States_19
+  - first:
+      213: 1767159508613206139
+    second: States_20
+  - first:
+      213: 7104804238202468580
+    second: States_21
+  - first:
+      213: -8782979856853741621
+    second: States_22
+  - first:
+      213: 8794184174105562138
+    second: States_23
+  - first:
+      213: 2154076202081630390
+    second: States_24
+  - first:
+      213: -1944740231464982943
+    second: States_25
+  - first:
+      213: -7718520667251159019
+    second: States_26
+  - first:
+      213: -5466662564837487021
+    second: States_27
+  - first:
+      213: 1252709544680538794
+    second: States_28
+  - first:
+      213: -6722933601591217171
+    second: States_29
+  - first:
+      213: 7255181847965092134
+    second: States_30
+  - first:
+      213: -6308405133293576398
+    second: States_31
+  - first:
+      213: -8512346002339839614
+    second: States_32
+  - first:
+      213: 8896005491744639115
+    second: States_33
+  - first:
+      213: -8386846556501797785
+    second: States_34
+  - first:
+      213: 8307465288102027663
+    second: States_35
+  - first:
+      213: -3489668820784972951
+    second: States_36
+  - first:
+      213: 8549512973135253094
+    second: States_37
+  - first:
+      213: -1267811045739717058
+    second: States_38
+  - first:
+      213: -8329535961363332259
+    second: States_39
+  - first:
+      213: -2521509062110787904
+    second: States_40
+  - first:
+      213: -6872024845645702325
+    second: States_41
+  - first:
+      213: -7006830441289651127
+    second: States_42
+  - first:
+      213: 7724118969648749721
+    second: States_43
+  - first:
+      213: 2081928116210531536
+    second: States_44
+  - first:
+      213: -5130749267878437044
+    second: States_45
+  - first:
+      213: -9069171111041651720
+    second: States_46
+  - first:
+      213: -6861809641073276972
+    second: States_47
+  - first:
+      213: -15400064238052547
+    second: States_48
+  - first:
+      213: -1032251158447866688
+    second: States_49
+  - first:
+      213: 5248013060971429170
+    second: States_50
+  - first:
+      213: -6222774044785954201
+    second: States_51
+  - first:
+      213: -4710484236307333855
+    second: States_52
+  - first:
+      213: 1089645926205570890
+    second: States_53
+  - first:
+      213: -8152172556654468776
+    second: States_54
+  - first:
+      213: 6633584615745875320
+    second: States_55
+  - first:
+      213: 8229673727737210162
+    second: States_56
+  - first:
+      213: 8432029967966058800
+    second: States_57
+  - first:
+      213: 355573550755580452
+    second: States_58
+  - first:
+      213: 1209788123268657797
+    second: States_59
+  - first:
+      213: -1999777692245795251
+    second: States_60
+  - first:
+      213: 6381713814589149593
+    second: States_61
+  - first:
+      213: 8403308258410777491
+    second: States_62
+  - first:
+      213: -4121561416932963505
+    second: States_63
+  - first:
+      213: 3199509787626885274
+    second: States_64
+  - first:
+      213: 4553122514885328193
+    second: States_65
+  - first:
+      213: 8556120784769886175
+    second: States_66
+  - first:
+      213: 6527167347031845103
+    second: States_67
+  - first:
+      213: 5116385617701726212
+    second: States_68
+  - first:
+      213: -3451677760202569760
+    second: States_69
+  - first:
+      213: -9007338578136539564
+    second: States_70
+  - first:
+      213: -1548858978494096757
+    second: States_71
+  - first:
+      213: 5939921270403586448
+    second: States_72
+  - first:
+      213: -6458675521996410078
+    second: States_73
+  - first:
+      213: 4177031162967835198
+    second: States_74
+  - first:
+      213: -8044725350745123475
+    second: States_75
+  - first:
+      213: 8271254097850728814
+    second: States_76
+  - first:
+      213: -2477197931729162995
+    second: States_77
+  - first:
+      213: 2888037876942581781
+    second: States_78
+  - first:
+      213: -4712342005523542577
+    second: States_79
+  - first:
+      213: 8739280543646656709
+    second: States_80
+  - first:
+      213: 6701075179058531253
+    second: States_81
+  - first:
+      213: -3552081482283515296
+    second: States_82
+  - first:
+      213: -609812405512480838
+    second: States_83
+  - first:
+      213: 8797255970260884405
+    second: States_84
+  - first:
+      213: 3814366587158006166
+    second: States_85
+  - first:
+      213: 3858153898087827748
+    second: States_86
+  - first:
+      213: 8892176680570959614
+    second: States_87
+  - first:
+      213: -6550946446563549464
+    second: States_88
+  - first:
+      213: 5027625550623497542
+    second: States_89
+  - first:
+      213: 3846749744563458542
+    second: States_90
+  - first:
+      213: -8822998947288816743
+    second: States_91
+  - first:
+      213: -258817899844501185
+    second: States_92
+  - first:
+      213: 4638578533732095500
+    second: States_93
+  - first:
+      213: -1591662225055307270
+    second: States_94
+  - first:
+      213: 3755357159089737774
+    second: States_95
+  - first:
+      213: 9045784056296605695
+    second: States_96
+  - first:
+      213: 6786462577355817318
+    second: States_97
+  - first:
+      213: 8061253313932351968
+    second: States_98
+  - first:
+      213: -8130143101522843216
+    second: States_99
+  - first:
+      213: 5300789806614781071
+    second: States_100
+  - first:
+      213: 1824154601490223057
+    second: States_101
+  - first:
+      213: -2246443169598352794
+    second: States_102
+  - first:
+      213: 7974020536238303236
+    second: States_103
+  - first:
+      213: 8376725971911296909
+    second: States_104
+  - first:
+      213: -5938487542318495665
+    second: States_105
+  - first:
+      213: 3172905609488454444
+    second: States_106
+  - first:
+      213: 4190058661294393756
+    second: States_107
+  - first:
+      213: -5464342834358053042
+    second: States_108
+  - first:
+      213: -3434054586977852828
+    second: States_109
+  - first:
+      213: 3191711395957361313
+    second: States_110
+  - first:
+      213: 1844514665808195511
+    second: States_111
+  - first:
+      213: -60546042125378800
+    second: States_112
+  - first:
+      213: -3261120040176632227
+    second: States_113
+  - first:
+      213: 2765267647661332394
+    second: States_114
+  - first:
+      213: 4230841733293567070
+    second: States_115
+  - first:
+      213: -6661011456067789043
+    second: States_116
+  - first:
+      213: -4452523901271262309
+    second: States_117
+  - first:
+      213: -6251409227395446575
+    second: States_118
+  - first:
+      213: 1760607662487608427
+    second: States_119
+  - first:
+      213: 8004134029030963034
+    second: States_120
+  - first:
+      213: -3073207651743176339
+    second: States_121
+  - first:
+      213: -5161646778507064926
+    second: States_122
+  - first:
+      213: -8066005031314187335
+    second: States_123
+  - first:
+      213: -7539070525017133042
+    second: States_124
+  - first:
+      213: 7490667134377087415
+    second: States_125
+  - first:
+      213: 4015298739943165027
+    second: States_126
+  - first:
+      213: -4373841429788626444
+    second: States_127
+  - first:
+      213: -7581964903832479245
+    second: States_128
+  - first:
+      213: -1455506902605207541
+    second: States_129
+  - first:
+      213: 7131461409693452933
+    second: States_130
+  - first:
+      213: 2009252749877291679
+    second: States_131
+  - first:
+      213: 1594076969789752232
+    second: States_132
+  - first:
+      213: 8882610224435659926
+    second: States_133
+  - first:
+      213: 358961661254155006
+    second: States_134
+  - first:
+      213: 1700241135644974362
+    second: States_135
+  - first:
+      213: 3522599755185332455
+    second: States_136
+  - first:
+      213: -8047434770823446954
+    second: States_137
+  - first:
+      213: 6641252204547215566
+    second: States_138
+  - first:
+      213: 8586977238634530733
+    second: States_139
+  - first:
+      213: 3179770116233042983
+    second: States_140
+  - first:
+      213: 4592607206146703036
+    second: States_141
+  - first:
+      213: -4590003019292703030
+    second: States_142
+  - first:
+      213: 2646976894285283196
+    second: States_143
+  - first:
+      213: 8822573782095518598
+    second: States_144
+  - first:
+      213: -75269753966106544
+    second: States_145
+  - first:
+      213: -9175802363515217620
+    second: States_146
+  - first:
+      213: 509598610976476347
+    second: States_147
+  - first:
+      213: -9014667803225942908
+    second: States_148
+  - first:
+      213: 7300269723925283396
+    second: States_149
+  - first:
+      213: -8202580143184660853
+    second: States_150
+  - first:
+      213: 3084786461626143729
+    second: States_151
+  - first:
+      213: 6767646538920617617
+    second: States_152
+  - first:
+      213: -8208923966879729695
+    second: States_153
+  - first:
+      213: 6245668922565271939
+    second: States_154
+  - first:
+      213: -7679800248060380811
+    second: States_155
+  - first:
+      213: 4715549028531505504
+    second: States_156
+  - first:
+      213: 5608799078372068517
+    second: States_157
+  - first:
+      213: -8285808102121763396
+    second: States_158
+  - first:
+      213: -6782288989137283964
+    second: States_159
+  - first:
+      213: -8230070292148182038
+    second: States_160
+  - first:
+      213: -8393033977479559955
+    second: States_161
+  - first:
+      213: 6641266706807215018
+    second: States_162
+  - first:
+      213: 103556417619116241
+    second: States_163
+  - first:
+      213: 2212364294794023758
+    second: States_164
+  - first:
+      213: 7739027142036837169
+    second: States_165
+  - first:
+      213: -4220302395599872564
+    second: States_166
+  - first:
+      213: 8932079747720991933
+    second: States_167
+  - first:
+      213: -2781293955537530345
+    second: States_168
+  - first:
+      213: 3600783376042561119
+    second: States_169
+  - first:
+      213: 1223882518527150901
+    second: States_170
+  - first:
+      213: 5116295665194958825
+    second: States_171
+  - first:
+      213: -7544768909103703828
+    second: States_172
+  - first:
+      213: 5653944468038102134
+    second: States_173
+  - first:
+      213: -5219398802030848519
+    second: States_174
+  - first:
+      213: -32605854470530161
+    second: States_175
+  - first:
+      213: 3244817756505682503
+    second: States_176
+  - first:
+      213: -3058657201542295617
+    second: States_177
+  - first:
+      213: -4414281792181158804
+    second: States_178
+  - first:
+      213: -1754183063599513277
+    second: States_179
+  - first:
+      213: 541317560538515077
+    second: States_180
+  - first:
+      213: -7211079413635001729
+    second: States_181
+  - first:
+      213: 6940200153370569866
+    second: States_182
+  - first:
+      213: -6664010518595160916
+    second: States_183
+  - first:
+      213: 2454161738184105760
+    second: States_184
+  - first:
+      213: 614862192158925620
+    second: States_185
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: States_0
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 917
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee181f89bc9d10a30800000000000000
+      internalID: 4179861397644083694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_1
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 920
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67907f9c69ef8ee00800000000000000
+      internalID: 1074388434714823030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_2
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 922
+        width: 43
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e7b6f30a6e69f20800000000000000
+      internalID: 3429181742222376488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_3
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 936
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37e23d46b739a8d0800000000000000
+      internalID: -2834673234334259395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_4
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 925
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a6d42910b417c00800000000000000
+      internalID: 896580270945036823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_5
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 934
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330304335e572bd20800000000000000
+      internalID: 3292823904829059123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_6
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 948
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1200c069a43c1f260800000000000000
+      internalID: 7129694410216570913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_7
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 932
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd34e4e1f54117b20800000000000000
+      internalID: 3130305614762099679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_8
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 952
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d5b1936a9c18d70800000000000000
+      internalID: 9043731242496515376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_9
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 946
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1812b0a6503efcb20800000000000000
+      internalID: 3156991476203463041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 915
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d39a41922cfd270800000000000000
+      internalID: 8277548121826344282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_11
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 940
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15d0a0f97c0c8b70800000000000000
+      internalID: 8902504281272276254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_12
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 941
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f68e66cacece130800000000000000
+      internalID: 3597510427567222636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 902
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceab85fc5dc0fb670800000000000000
+      internalID: 8556571929473497836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_14
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 921
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236194af9d97d0520800000000000000
+      internalID: 2669924131214530098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_15
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 924
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9e0647139d5b2e0800000000000000
+      internalID: -2110542043924076045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_16
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 916
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444fd89730f866700800000000000000
+      internalID: 533270850977002564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_17
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 928
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18c9f8a05dbc19b0800000000000000
+      internalID: -5107999723215009766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_18
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 923
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fb90a26529e9610800000000000000
+      internalID: 1629901013924822890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_19
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 929
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda72c94ad944bdf0800000000000000
+      internalID: -165426084416685347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_20
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 916
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b701854d536368810800000000000000
+      internalID: 1767159508613206139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_21
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 901
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e87fb0dfc5599260800000000000000
+      internalID: 7104804238202468580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 896
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf42daba569c1680800000000000000
+      internalID: -8782979856853741621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_23
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 896
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c8ceaa9e73b0a70800000000000000
+      internalID: 8794184174105562138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_24
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 895
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8b23c94e0d4ed10800000000000000
+      internalID: 2154076202081630390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_25
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 893
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1666e1b2015e205e0800000000000000
+      internalID: -1944740231464982943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_26
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 906
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510dbfcf85e42e490800000000000000
+      internalID: -7718520667251159019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_27
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 891
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e8fe36c538224b0800000000000000
+      internalID: -5466662564837487021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_28
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 890
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2cc6991b4826110800000000000000
+      internalID: 1252709544680538794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_29
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 888
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de33e9c428753b2a0800000000000000
+      internalID: -6722933601591217171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_30
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 890
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62942dc73759fa460800000000000000
+      internalID: 7255181847965092134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_31
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 895
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f19c264fa0478a0800000000000000
+      internalID: -6308405133293576398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_32
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 891
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281415549621ed980800000000000000
+      internalID: -8512346002339839614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 795
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b880d579cd5f47b70800000000000000
+      internalID: 8896005491744639115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_34
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 795
+        width: 79
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76490060e7feb9b80800000000000000
+      internalID: -8386846556501797785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_35
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 798
+        width: 69
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81a5392aab0a4370800000000000000
+      internalID: 8307465288102027663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_36
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 797
+        width: 65
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bfa5152b4329fc0800000000000000
+      internalID: -3489668820784972951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_37
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 797
+        width: 74
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e025670c8f5a670800000000000000
+      internalID: 8549512973135253094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_38
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 799
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e1e503294d76ee0800000000000000
+      internalID: -1267811045739717058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_39
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 799
+        width: 83
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c817cc2b876c80800000000000000
+      internalID: -8329535961363332259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_40
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 798
+        width: 85
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c645f61edcc10dd0800000000000000
+      internalID: -2521509062110787904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_41
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 700
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b11abffc9a1a0a0800000000000000
+      internalID: -6872024845645702325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_42
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 700
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c698166dcb2ce90800000000000000
+      internalID: -7006830441289651127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_43
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 701
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c15cc5745913b60800000000000000
+      internalID: 7724118969648749721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_44
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 698
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc70a6579e74ec10800000000000000
+      internalID: 2081928116210531536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_45
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 700
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f928889baebc8b0800000000000000
+      internalID: -5130749267878437044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_46
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 701
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fba02fcce4d32280800000000000000
+      internalID: -9069171111041651720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_47
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 700
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d70a73ac74f5c0a0800000000000000
+      internalID: -6861809641073276972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_48
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 700
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b929129b949cff0800000000000000
+      internalID: -15400064238052547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_49
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 629
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccbabd5a05bca1f0800000000000000
+      internalID: -1032251158447866688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_50
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 608
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23dffc3e210b4d840800000000000000
+      internalID: 5248013060971429170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 645
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7623307d9f344a9a0800000000000000
+      internalID: -6222774044785954201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_52
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 631
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12df2d65b8ff0aeb0800000000000000
+      internalID: -4710484236307333855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_53
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 629
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f3f6a52333f1f00800000000000000
+      internalID: 1089645926205570890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_54
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 629
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8512ce4704aadde80800000000000000
+      internalID: -8152172556654468776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_55
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 606
+        width: 33
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d6701df0a3f0c50800000000000000
+      internalID: 6633584615745875320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_56
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 629
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235242717aca53270800000000000000
+      internalID: 8229673727737210162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_57
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 629
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039b010c496940570800000000000000
+      internalID: 8432029967966058800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_58
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 608
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a8f40b2404fe400800000000000000
+      internalID: 355573550755580452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_59
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 608
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5823aec63e70ac010800000000000000
+      internalID: 1209788123268657797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_60
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 608
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e50ffb8cc5f34e0800000000000000
+      internalID: -1999777692245795251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_61
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 608
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9911ac017e6609850800000000000000
+      internalID: 6381713814589149593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_62
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 609
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b4ea0a65c8e9470800000000000000
+      internalID: 8403308258410777491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_63
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 608
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b41cf6ab54dc6c0800000000000000
+      internalID: -4121561416932963505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_64
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 526
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90d2ea3331f66c20800000000000000
+      internalID: 3199509787626885274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_65
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 543
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14db296cdc0ff2f30800000000000000
+      internalID: 4553122514885328193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_66
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 526
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7ab8f75827db670800000000000000
+      internalID: 8556120784769886175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_67
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 541
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8ac55ae18259a50800000000000000
+      internalID: 6527167347031845103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_68
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 527
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408670d8c9d010740800000000000000
+      internalID: 5116385617701726212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_69
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 541
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e782086d5d2910d0800000000000000
+      internalID: -3451677760202569760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_70
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 542
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45edf7e39418ff280800000000000000
+      internalID: -9007338578136539564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_71
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 526
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a5fab17f8518ae0800000000000000
+      internalID: -1548858978494096757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_72
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 540
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0995134ace6de6250800000000000000
+      internalID: 5939921270403586448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_73
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 541
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223b4ef05dc2e56a0800000000000000
+      internalID: -6458675521996410078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_74
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 540
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e324f6c36bbc7f930800000000000000
+      internalID: 4177031162967835198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_75
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 548
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65d1419ae46b5090800000000000000
+      internalID: -8044725350745123475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_76
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 543
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61036d67c569c270800000000000000
+      internalID: 8271254097850728814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_77
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 540
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d63f81b993f9dd0800000000000000
+      internalID: -2477197931729162995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_78
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 548
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5103909c52f541820800000000000000
+      internalID: 2888037876942581781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_79
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 541
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd0e9cb9e56a9eb0800000000000000
+      internalID: -4712342005523542577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_80
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 548
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8aa8c0a59284970800000000000000
+      internalID: 8739280543646656709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_81
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 541
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb88fc1f500ffc50800000000000000
+      internalID: 6701075179058531253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_82
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 549
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0628f3b26b874bec0800000000000000
+      internalID: -3552081482283515296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_83
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 542
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab75dcd19d28987f0800000000000000
+      internalID: -609812405512480838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_84
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 437
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb9591f1b1261a70800000000000000
+      internalID: 8797255970260884405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_85
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 429
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6990cae933a5fe430800000000000000
+      internalID: 3814366587158006166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_86
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 431
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4294058678aea8530800000000000000
+      internalID: 3858153898087827748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_87
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 437
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6b175049b576b70800000000000000
+      internalID: 8892176680570959614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_88
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 430
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eed8fd4aec5615a0800000000000000
+      internalID: -6550946446563549464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_89
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 438
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d57900dc6b5c540800000000000000
+      internalID: 5027625550623497542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_90
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 423
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee197800386626530800000000000000
+      internalID: 3846749744563458542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_91
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 437
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993643524396e8580800000000000000
+      internalID: -8822998947288816743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_92
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 429
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31814acd7e786cf0800000000000000
+      internalID: -258817899844501185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_93
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 430
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c069ad5a99a8f5040800000000000000
+      internalID: 4638578533732095500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_94
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 437
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9ab29a3a749e9e0800000000000000
+      internalID: -1591662225055307270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_95
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 430
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2093408075bd1430800000000000000
+      internalID: 3755357159089737774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_96
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 438
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7837e2ca4198d70800000000000000
+      internalID: 9045784056296605695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_97
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 423
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66186c402cb5e2e50800000000000000
+      internalID: 6786462577355817318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_98
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 422
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e9d06dbd235fdf60800000000000000
+      internalID: 8061253313932351968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_99
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 423
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b963acacedeb2f80800000000000000
+      internalID: -8130143101522843216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_100
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 424
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c194c8e30309940800000000000000
+      internalID: 5300789806614781071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_101
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 422
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df083df1f2b05910800000000000000
+      internalID: 1824154601490223057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_102
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 423
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662dcf3e6d703d0e0800000000000000
+      internalID: -2246443169598352794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_103
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 424
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4086726fd6969ae60800000000000000
+      internalID: 7974020536238303236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_104
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 349
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87cf80c3eb104470800000000000000
+      internalID: 8376725971911296909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_105
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 348
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4806013b01469da0800000000000000
+      internalID: -5938487542318495665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_106
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 356
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23576f47dc680c20800000000000000
+      internalID: 3172905609488454444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_107
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 349
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99408e0724162a30800000000000000
+      internalID: 4190058661294393756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_108
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 355
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47132bb421ca24b0800000000000000
+      internalID: -5464342834358053042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_109
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 350
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46262eb2c89c750d0800000000000000
+      internalID: -3434054586977852828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_110
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 350
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaca9daa9c3b4c20800000000000000
+      internalID: 3191711395957361313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_111
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 354
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfee7ed058099910800000000000000
+      internalID: 1844514665808195511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_112
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 351
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b9f8a02b5e82ff0800000000000000
+      internalID: -60546042125378800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_113
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 346
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e3d530a9c2eb2d0800000000000000
+      internalID: -3261120040176632227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_114
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 349
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7dbb74644306620800000000000000
+      internalID: 2765267647661332394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_115
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 355
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c6cd5f328f6ba30800000000000000
+      internalID: 4230841733293567070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_116
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 350
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f954c4f555f83a0800000000000000
+      internalID: -6661011456067789043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_117
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 344
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b3ace2a157532c0800000000000000
+      internalID: -4452523901271262309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_118
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 348
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8ce77dd688e39a0800000000000000
+      internalID: -6251409227395446575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_119
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 356
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c9767475fee6810800000000000000
+      internalID: 1760607662487608427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_120
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 349
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57b10fdd75641f60800000000000000
+      internalID: 8004134029030963034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_121
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 343
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69e5dc5ce5c955d0800000000000000
+      internalID: -3073207651743176339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_122
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 349
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a90c0f3a952e58b0800000000000000
+      internalID: -5161646778507064926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_123
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 355
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb1108d82bcf0090800000000000000
+      internalID: -8066005031314187335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_124
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 350
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e007cbb1d47df5790800000000000000
+      internalID: -7539070525017133042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_125
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 343
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b15d3b421234f760800000000000000
+      internalID: 7490667134377087415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_126
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 255
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cc2651ee439b730800000000000000
+      internalID: 4015298739943165027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_127
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 242
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1ff89a46efc43c0800000000000000
+      internalID: -4373841429788626444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_128
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 255
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f91697471377c690800000000000000
+      internalID: -7581964903832479245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_129
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 253
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0866160f200dcbe0800000000000000
+      internalID: -1455506902605207541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_130
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 206
+        width: 21
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a4f263e5a08f260800000000000000
+      internalID: 7131461409693452933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_131
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 193
+        width: 43
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aa9640bbc42eb10800000000000000
+      internalID: 2009252749877291679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_132
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 194
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a303f8ee8c4f1610800000000000000
+      internalID: 1594076969789752232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_133
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 195
+        width: 81
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6948db1efee554b70800000000000000
+      internalID: 8882610224435659926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_134
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 265
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efab903aab94bf400800000000000000
+      internalID: 358961661254155006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_135
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 226
+        width: 21
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d10aafd48789710800000000000000
+      internalID: 1700241135644974362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_136
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 260
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e023b550d9c2e030800000000000000
+      internalID: 3522599755185332455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_137
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 193
+        width: 43
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ef0fb86b4c15090800000000000000
+      internalID: -8047434770823446954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_138
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 194
+        width: 53
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec011d371b77a2c50800000000000000
+      internalID: 6641252204547215566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_139
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 240
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da70d238d421b2770800000000000000
+      internalID: 8586977238634530733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_140
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 196
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c1975d210d02c20800000000000000
+      internalID: 3179770116233042983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_141
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 198
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbef54bdbe73cbf30800000000000000
+      internalID: 4592607206146703036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_142
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 211
+        width: 18
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac68615a2980d40c0800000000000000
+      internalID: -4590003019292703030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_143
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 213
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f7a880673fbb420800000000000000
+      internalID: 2646976894285283196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_144
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 228
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b5a7e5c14107a70800000000000000
+      internalID: 8822573782095518598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_145
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 230
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058e48cbe8694fef0800000000000000
+      internalID: -75269753966106544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_146
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 193
+        width: 37
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c295c79ad5009a080800000000000000
+      internalID: -9175802363515217620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_147
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 200
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc09499c35721700800000000000000
+      internalID: 509598610976476347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_148
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 196
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484119c056775e280800000000000000
+      internalID: -9014667803225942908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_149
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 194
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4420b1ba2a4cf4560800000000000000
+      internalID: 7300269723925283396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_150
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 201
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b863ec3a1d49a2e80800000000000000
+      internalID: -8202580143184660853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_151
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 197
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3192561fc5fca20800000000000000
+      internalID: 3084786461626143729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_152
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 192
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196e3cdaba28bed50800000000000000
+      internalID: 6767646538920617617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_153
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 199
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e771f5152b041e80800000000000000
+      internalID: -8208923966879729695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_154
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 121
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381233a4bc21da650800000000000000
+      internalID: 6245668922565271939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_155
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 152
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579776c1d5edb6590800000000000000
+      internalID: -7679800248060380811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_156
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 120
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0690f8e7bdef07140800000000000000
+      internalID: 4715549028531505504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_157
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 140
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5acc7ea8b0576dd40800000000000000
+      internalID: 5608799078372068517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_158
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 118
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd8af36e65e20d80800000000000000
+      internalID: -8285808102121763396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_159
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 136
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484dd66391870e1a0800000000000000
+      internalID: -6782288989137283964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_160
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 120
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae323009caae8cd80800000000000000
+      internalID: -8230070292148182038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_161
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 141
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de40c80d014f58b80800000000000000
+      internalID: -8393033977479559955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_162
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 148
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa35fd502e48a2c50800000000000000
+      internalID: 6641266706807215018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_163
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 146
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d0466e5308ef6100800000000000000
+      internalID: 103556417619116241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_164
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 109
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4394f0ca95e3be10800000000000000
+      internalID: 2212364294794023758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_165
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 144
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133563cbe2c866b60800000000000000
+      internalID: 7739027142036837169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_166
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 146
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd1a81d4597e65c0800000000000000
+      internalID: -4220302395599872564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_167
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 120
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4de54d43f15fb70800000000000000
+      internalID: 8932079747720991933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_168
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 113
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7129e3422ebd669d0800000000000000
+      internalID: -2781293955537530345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_169
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 111
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e062a176d88f130800000000000000
+      internalID: 3600783376042561119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_170
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 62
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b0f9b8aaa1cf010800000000000000
+      internalID: 1223882518527150901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_171
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 30
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eff0d9dccbb00740800000000000000
+      internalID: 5116295665194958825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_172
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 66
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce8567ca6a89b4790800000000000000
+      internalID: -7544768909103703828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_173
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c223da988d67e40800000000000000
+      internalID: 5653944468038102134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_174
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 67
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f51adf6178f097b0800000000000000
+      internalID: -5219398802030848519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_175
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b9faae5292c8ff0800000000000000
+      internalID: -32605854470530161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_176
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 67
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742b669ce88e70d20800000000000000
+      internalID: 3244817756505682503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_177
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf816c0b777d85d0800000000000000
+      internalID: -3058657201542295617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_178
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 30
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c319e09125db2c0800000000000000
+      internalID: -4414281792181158804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_179
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 58
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34105273cc3e7a7e0800000000000000
+      internalID: -1754183063599513277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_180
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586449a0475238700800000000000000
+      internalID: 541317560538515077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_181
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 59
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72572faa791deb90800000000000000
+      internalID: -7211079413635001729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_182
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ca3cbc44b805060800000000000000
+      internalID: 6940200153370569866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_183
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 30
+        width: 54
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca43ba3adbda483a0800000000000000
+      internalID: -6664010518595160916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_184
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 54
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f91d1291fee0220800000000000000
+      internalID: 2454161738184105760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: States_185
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4336375f7ed688800800000000000000
+      internalID: 614862192158925620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      States_0: 4179861397644083694
+      States_1: 1074388434714823030
+      States_10: 8277548121826344282
+      States_100: 5300789806614781071
+      States_101: 1824154601490223057
+      States_102: -2246443169598352794
+      States_103: 7974020536238303236
+      States_104: 8376725971911296909
+      States_105: -5938487542318495665
+      States_106: 3172905609488454444
+      States_107: 4190058661294393756
+      States_108: -5464342834358053042
+      States_109: -3434054586977852828
+      States_11: 8902504281272276254
+      States_110: 3191711395957361313
+      States_111: 1844514665808195511
+      States_112: -60546042125378800
+      States_113: -3261120040176632227
+      States_114: 2765267647661332394
+      States_115: 4230841733293567070
+      States_116: -6661011456067789043
+      States_117: -4452523901271262309
+      States_118: -6251409227395446575
+      States_119: 1760607662487608427
+      States_12: 3597510427567222636
+      States_120: 8004134029030963034
+      States_121: -3073207651743176339
+      States_122: -5161646778507064926
+      States_123: -8066005031314187335
+      States_124: -7539070525017133042
+      States_125: 7490667134377087415
+      States_126: 4015298739943165027
+      States_127: -4373841429788626444
+      States_128: -7581964903832479245
+      States_129: -1455506902605207541
+      States_13: 8556571929473497836
+      States_130: 7131461409693452933
+      States_131: 2009252749877291679
+      States_132: 1594076969789752232
+      States_133: 8882610224435659926
+      States_134: 358961661254155006
+      States_135: 1700241135644974362
+      States_136: 3522599755185332455
+      States_137: -8047434770823446954
+      States_138: 6641252204547215566
+      States_139: 8586977238634530733
+      States_14: 2669924131214530098
+      States_140: 3179770116233042983
+      States_141: 4592607206146703036
+      States_142: -4590003019292703030
+      States_143: 2646976894285283196
+      States_144: 8822573782095518598
+      States_145: -75269753966106544
+      States_146: -9175802363515217620
+      States_147: 509598610976476347
+      States_148: -9014667803225942908
+      States_149: 7300269723925283396
+      States_15: -2110542043924076045
+      States_150: -8202580143184660853
+      States_151: 3084786461626143729
+      States_152: 6767646538920617617
+      States_153: -8208923966879729695
+      States_154: 6245668922565271939
+      States_155: -7679800248060380811
+      States_156: 4715549028531505504
+      States_157: 5608799078372068517
+      States_158: -8285808102121763396
+      States_159: -6782288989137283964
+      States_16: 533270850977002564
+      States_160: -8230070292148182038
+      States_161: -8393033977479559955
+      States_162: 6641266706807215018
+      States_163: 103556417619116241
+      States_164: 2212364294794023758
+      States_165: 7739027142036837169
+      States_166: -4220302395599872564
+      States_167: 8932079747720991933
+      States_168: -2781293955537530345
+      States_169: 3600783376042561119
+      States_17: -5107999723215009766
+      States_170: 1223882518527150901
+      States_171: 5116295665194958825
+      States_172: -7544768909103703828
+      States_173: 5653944468038102134
+      States_174: -5219398802030848519
+      States_175: -32605854470530161
+      States_176: 3244817756505682503
+      States_177: -3058657201542295617
+      States_178: -4414281792181158804
+      States_179: -1754183063599513277
+      States_18: 1629901013924822890
+      States_180: 541317560538515077
+      States_181: -7211079413635001729
+      States_182: 6940200153370569866
+      States_183: -6664010518595160916
+      States_184: 2454161738184105760
+      States_185: 614862192158925620
+      States_19: -165426084416685347
+      States_2: 3429181742222376488
+      States_20: 1767159508613206139
+      States_21: 7104804238202468580
+      States_22: -8782979856853741621
+      States_23: 8794184174105562138
+      States_24: 2154076202081630390
+      States_25: -1944740231464982943
+      States_26: -7718520667251159019
+      States_27: -5466662564837487021
+      States_28: 1252709544680538794
+      States_29: -6722933601591217171
+      States_3: -2834673234334259395
+      States_30: 7255181847965092134
+      States_31: -6308405133293576398
+      States_32: -8512346002339839614
+      States_33: 8896005491744639115
+      States_34: -8386846556501797785
+      States_35: 8307465288102027663
+      States_36: -3489668820784972951
+      States_37: 8549512973135253094
+      States_38: -1267811045739717058
+      States_39: -8329535961363332259
+      States_4: 896580270945036823
+      States_40: -2521509062110787904
+      States_41: -6872024845645702325
+      States_42: -7006830441289651127
+      States_43: 7724118969648749721
+      States_44: 2081928116210531536
+      States_45: -5130749267878437044
+      States_46: -9069171111041651720
+      States_47: -6861809641073276972
+      States_48: -15400064238052547
+      States_49: -1032251158447866688
+      States_5: 3292823904829059123
+      States_50: 5248013060971429170
+      States_51: -6222774044785954201
+      States_52: -4710484236307333855
+      States_53: 1089645926205570890
+      States_54: -8152172556654468776
+      States_55: 6633584615745875320
+      States_56: 8229673727737210162
+      States_57: 8432029967966058800
+      States_58: 355573550755580452
+      States_59: 1209788123268657797
+      States_6: 7129694410216570913
+      States_60: -1999777692245795251
+      States_61: 6381713814589149593
+      States_62: 8403308258410777491
+      States_63: -4121561416932963505
+      States_64: 3199509787626885274
+      States_65: 4553122514885328193
+      States_66: 8556120784769886175
+      States_67: 6527167347031845103
+      States_68: 5116385617701726212
+      States_69: -3451677760202569760
+      States_7: 3130305614762099679
+      States_70: -9007338578136539564
+      States_71: -1548858978494096757
+      States_72: 5939921270403586448
+      States_73: -6458675521996410078
+      States_74: 4177031162967835198
+      States_75: -8044725350745123475
+      States_76: 8271254097850728814
+      States_77: -2477197931729162995
+      States_78: 2888037876942581781
+      States_79: -4712342005523542577
+      States_8: 9043731242496515376
+      States_80: 8739280543646656709
+      States_81: 6701075179058531253
+      States_82: -3552081482283515296
+      States_83: -609812405512480838
+      States_84: 8797255970260884405
+      States_85: 3814366587158006166
+      States_86: 3858153898087827748
+      States_87: 8892176680570959614
+      States_88: -6550946446563549464
+      States_89: 5027625550623497542
+      States_9: 3156991476203463041
+      States_90: 3846749744563458542
+      States_91: -8822998947288816743
+      States_92: -258817899844501185
+      States_93: 4638578533732095500
+      States_94: -1591662225055307270
+      States_95: 3755357159089737774
+      States_96: 9045784056296605695
+      States_97: 6786462577355817318
+      States_98: 8061253313932351968
+      States_99: -8130143101522843216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

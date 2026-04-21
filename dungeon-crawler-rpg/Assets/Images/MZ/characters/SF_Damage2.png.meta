@@ -1,0 +1,1950 @@
+fileFormatVersion: 2
+guid: 266a3628a9a067642bdc188e631f2546
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7725864596784426254
+    second: SF_Damage2_0
+  - first:
+      213: -2083269954881858864
+    second: SF_Damage2_1
+  - first:
+      213: 4539840873594648099
+    second: SF_Damage2_2
+  - first:
+      213: 934698497745584751
+    second: SF_Damage2_3
+  - first:
+      213: -1403817611258132366
+    second: SF_Damage2_4
+  - first:
+      213: -8639386645616868050
+    second: SF_Damage2_5
+  - first:
+      213: 8585101241123634290
+    second: SF_Damage2_6
+  - first:
+      213: 4924629926151224799
+    second: SF_Damage2_7
+  - first:
+      213: -8333041620284026528
+    second: SF_Damage2_8
+  - first:
+      213: 1444115168126491241
+    second: SF_Damage2_9
+  - first:
+      213: 922555666278361291
+    second: SF_Damage2_10
+  - first:
+      213: -7578658346432669115
+    second: SF_Damage2_11
+  - first:
+      213: -2043993386744636461
+    second: SF_Damage2_12
+  - first:
+      213: 5529429665966809475
+    second: SF_Damage2_13
+  - first:
+      213: -5805280667077440369
+    second: SF_Damage2_14
+  - first:
+      213: 8219046089101447671
+    second: SF_Damage2_15
+  - first:
+      213: -2654697180554023141
+    second: SF_Damage2_16
+  - first:
+      213: 8927263294244333576
+    second: SF_Damage2_17
+  - first:
+      213: 6636139359807859391
+    second: SF_Damage2_18
+  - first:
+      213: 8100697594754547141
+    second: SF_Damage2_19
+  - first:
+      213: -7769243231022593086
+    second: SF_Damage2_20
+  - first:
+      213: 2134729016222705363
+    second: SF_Damage2_21
+  - first:
+      213: -1949867383339653099
+    second: SF_Damage2_22
+  - first:
+      213: 5699700425565798364
+    second: SF_Damage2_23
+  - first:
+      213: -2316564554682780667
+    second: SF_Damage2_24
+  - first:
+      213: -4762059539300707328
+    second: SF_Damage2_25
+  - first:
+      213: -8501155431941391305
+    second: SF_Damage2_26
+  - first:
+      213: -6229090779159288906
+    second: SF_Damage2_27
+  - first:
+      213: 9173155707277171855
+    second: SF_Damage2_28
+  - first:
+      213: 5672233529870693793
+    second: SF_Damage2_29
+  - first:
+      213: 5964192844633114109
+    second: SF_Damage2_30
+  - first:
+      213: -3526484238134194516
+    second: SF_Damage2_31
+  - first:
+      213: -2969308930326782089
+    second: SF_Damage2_32
+  - first:
+      213: 7846147542335623552
+    second: SF_Damage2_33
+  - first:
+      213: -8365554079430821858
+    second: SF_Damage2_34
+  - first:
+      213: 7377594867703605463
+    second: SF_Damage2_35
+  - first:
+      213: -1216427476870586891
+    second: SF_Damage2_36
+  - first:
+      213: -5795581011661909350
+    second: SF_Damage2_37
+  - first:
+      213: -1920165367423353068
+    second: SF_Damage2_38
+  - first:
+      213: -7971992072235646100
+    second: SF_Damage2_39
+  - first:
+      213: -2460572567428848318
+    second: SF_Damage2_40
+  - first:
+      213: 18844493506344941
+    second: SF_Damage2_41
+  - first:
+      213: 7135795410197894772
+    second: SF_Damage2_42
+  - first:
+      213: 5772945053209956915
+    second: SF_Damage2_43
+  - first:
+      213: -1505253811548225496
+    second: SF_Damage2_44
+  - first:
+      213: 8336708650708890098
+    second: SF_Damage2_45
+  - first:
+      213: 5330519558281464702
+    second: SF_Damage2_46
+  - first:
+      213: -4278538759943816416
+    second: SF_Damage2_47
+  - first:
+      213: -1888576995593405286
+    second: SF_Damage2_48
+  - first:
+      213: -6411466203918783594
+    second: SF_Damage2_49
+  - first:
+      213: 5136143037743003717
+    second: SF_Damage2_50
+  - first:
+      213: -5006619812170686001
+    second: SF_Damage2_51
+  - first:
+      213: 7112589507485126942
+    second: SF_Damage2_52
+  - first:
+      213: 521672358372520142
+    second: SF_Damage2_53
+  - first:
+      213: -726307733241926516
+    second: SF_Damage2_54
+  - first:
+      213: 5798127198426446550
+    second: SF_Damage2_55
+  - first:
+      213: 8972199081727702186
+    second: SF_Damage2_56
+  - first:
+      213: 5202414058844616590
+    second: SF_Damage2_57
+  - first:
+      213: -285874816405488644
+    second: SF_Damage2_58
+  - first:
+      213: -3465774334704726183
+    second: SF_Damage2_59
+  - first:
+      213: 6346764774804693036
+    second: SF_Damage2_60
+  - first:
+      213: -4544717943831850697
+    second: SF_Damage2_61
+  - first:
+      213: 4876130395458990902
+    second: SF_Damage2_62
+  - first:
+      213: 2884579876918507495
+    second: SF_Damage2_63
+  - first:
+      213: -5740807937233655145
+    second: SF_Damage2_64
+  - first:
+      213: 3670383191790525204
+    second: SF_Damage2_65
+  - first:
+      213: -2204824033798314798
+    second: SF_Damage2_66
+  - first:
+      213: 8874614768020852986
+    second: SF_Damage2_67
+  - first:
+      213: -2349477520752531044
+    second: SF_Damage2_68
+  - first:
+      213: -2319721323107381588
+    second: SF_Damage2_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SF_Damage2_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 337
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2d5e5251738c490800000000000000
+      internalID: -7725864596784426254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 336
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2d500830db613e0800000000000000
+      internalID: -2083269954881858864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 336
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326786fa831c00f30800000000000000
+      internalID: 4539840873594648099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 335
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62873ad457b8fc00800000000000000
+      internalID: 934698497745584751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278858ff153a48ce0800000000000000
+      internalID: -1403817611258132366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_5
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 336
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c0c68e9bba1880800000000000000
+      internalID: -8639386645616868050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_6
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 287
+        width: 37
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c70fdc718642770800000000000000
+      internalID: 8585101241123634290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd708673dcc75440800000000000000
+      internalID: 4924629926151224799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_8
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 336
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061dc64fbc61b5c80800000000000000
+      internalID: -8333041620284026528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_9
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 335
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96adeea18178a0410800000000000000
+      internalID: 1444115168126491241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_10
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 335
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8ab069d739dcc00800000000000000
+      internalID: 922555666278361291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_11
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 336
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ad4da236233d690800000000000000
+      internalID: -7578658346432669115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_12
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 289
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db96d328d642a3e0800000000000000
+      internalID: -2043993386744636461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 288
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381657a2cfa7cbc40800000000000000
+      internalID: 5529429665966809475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 47
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c0861bdff7f6fa0800000000000000
+      internalID: -5805280667077440369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 287
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f194752fdaef0270800000000000000
+      internalID: 8219046089101447671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_16
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 287
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1fa8debafe982bd0800000000000000
+      internalID: -2654697180554023141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_17
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 288
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80821dddaa204eb70800000000000000
+      internalID: 8927263294244333576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_18
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 287
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbae555869d481c50800000000000000
+      internalID: 6636139359807859391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_19
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 288
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdb4380b857b6070800000000000000
+      internalID: 8100697594754547141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_20
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 287
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb4a41d17a1e2490800000000000000
+      internalID: -7769243231022593086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_21
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 287
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d66cafdab410ad10800000000000000
+      internalID: 2134729016222705363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_22
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 288
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5186be812fda0f4e0800000000000000
+      internalID: -1949867383339653099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_23
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 191
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdffdf7b657691f40800000000000000
+      internalID: 5699700425565798364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 239
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5043fdaafc8e9dfd0800000000000000
+      internalID: -2316564554682780667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 239
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00498b85414c9edb0800000000000000
+      internalID: -4762059539300707328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 240
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c30cafc24d50a80800000000000000
+      internalID: -8501155431941391305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_27
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 239
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3ac8280f2dd89a0800000000000000
+      internalID: -6229090779159288906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_28
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 191
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c5a99a3889d4f70800000000000000
+      internalID: 9173155707277171855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_29
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 239
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5b007b752d7be40800000000000000
+      internalID: 5672233529870693793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_30
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 240
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df58844eac115c250800000000000000
+      internalID: 5964192844633114109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_31
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 191
+        width: 39
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae4ffff4496f0fc0800000000000000
+      internalID: -3526484238134194516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_32
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 191
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f1a7b8245eac6d0800000000000000
+      internalID: -2969308930326782089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_33
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 239
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081183c7e9d13ec60800000000000000
+      internalID: 7846147542335623552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_34
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 240
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18b43a23e497eb80800000000000000
+      internalID: -8365554079430821858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_35
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 191
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8e73aa17b726660800000000000000
+      internalID: 7377594867703605463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_36
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 239
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd9a1a97a16e1fe0800000000000000
+      internalID: -1216427476870586891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_37
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 239
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9294e4b6c5f19fa0800000000000000
+      internalID: -5795581011661909350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_38
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 240
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f39b495c33a55e0800000000000000
+      internalID: -1920165367423353068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_39
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 191
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c630a2e927bcd5190800000000000000
+      internalID: -7971992072235646100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_40
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 192
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245255e594a4addd0800000000000000
+      internalID: -2460572567428848318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_41
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 191
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7fa6d87f2f24000800000000000000
+      internalID: 18844493506344941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_42
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 192
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47655b65e10770360800000000000000
+      internalID: 7135795410197894772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_43
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 192
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3329d6480fe9d1050800000000000000
+      internalID: 5772945053209956915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_44
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 191
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8208dd132a34c1be0800000000000000
+      internalID: -1505253811548225496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_45
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 192
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1fd691950f1b370800000000000000
+      internalID: 8336708650708890098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 143
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b83a3cb4fc9f940800000000000000
+      internalID: 5330519558281464702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_47
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 143
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bfecf9aa39f94c0800000000000000
+      internalID: -4278538759943816416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_48
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 143
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c3ea68a3d6ac5e0800000000000000
+      internalID: -1888576995593405286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_49
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 143
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69baff9f475e507a0800000000000000
+      internalID: -6411466203918783594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_50
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 143
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548744061ee374740800000000000000
+      internalID: 5136143037743003717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_51
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 144
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1222a9ec9e48ab0800000000000000
+      internalID: -5006619812170686001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_52
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 95
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1152d2197ef4b260800000000000000
+      internalID: 7112589507485126942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_53
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 95
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec03fe9fe3a5d3700800000000000000
+      internalID: 521672358372520142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_54
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 95
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cee7af6f2abe5f0800000000000000
+      internalID: -726307733241926516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_55
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 95
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da3db897f5177050800000000000000
+      internalID: 5798127198426446550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_56
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 95
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa437703787a38c70800000000000000
+      internalID: 8972199081727702186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_57
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 96
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e877eefd500b23840800000000000000
+      internalID: 5202414058844616590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_58
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 47
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbbbed7e5e580cf0800000000000000
+      internalID: -285874816405488644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_59
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 47
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f4244ea9817efc0800000000000000
+      internalID: -3465774334704726183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_60
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 47
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c202233afec341850800000000000000
+      internalID: 6346764774804693036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_61
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 47
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7311f89eb1bede0c0800000000000000
+      internalID: -4544717943831850697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_62
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 47
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63371d382ce7ba340800000000000000
+      internalID: 4876130395458990902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_63
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 48
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7b7f96d16180820800000000000000
+      internalID: 2884579876918507495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_64
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79ae171e89d8450b0800000000000000
+      internalID: -5740807937233655145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_65
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 0
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b1d300112dfe230800000000000000
+      internalID: 3670383191790525204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_66
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d425311934e661e0800000000000000
+      internalID: -2204824033798314798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_67
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 0
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0915e9c17f82b70800000000000000
+      internalID: 8874614768020852986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_68
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 0
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99a7c794aaf46fd0800000000000000
+      internalID: -2349477520752531044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SF_Damage2_69
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 0
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae094e3fb1becfd0800000000000000
+      internalID: -2319721323107381588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SF_Damage2_0: -7725864596784426254
+      SF_Damage2_1: -2083269954881858864
+      SF_Damage2_10: 922555666278361291
+      SF_Damage2_11: -7578658346432669115
+      SF_Damage2_12: -2043993386744636461
+      SF_Damage2_13: 5529429665966809475
+      SF_Damage2_14: -5805280667077440369
+      SF_Damage2_15: 8219046089101447671
+      SF_Damage2_16: -2654697180554023141
+      SF_Damage2_17: 8927263294244333576
+      SF_Damage2_18: 6636139359807859391
+      SF_Damage2_19: 8100697594754547141
+      SF_Damage2_2: 4539840873594648099
+      SF_Damage2_20: -7769243231022593086
+      SF_Damage2_21: 2134729016222705363
+      SF_Damage2_22: -1949867383339653099
+      SF_Damage2_23: 5699700425565798364
+      SF_Damage2_24: -2316564554682780667
+      SF_Damage2_25: -4762059539300707328
+      SF_Damage2_26: -8501155431941391305
+      SF_Damage2_27: -6229090779159288906
+      SF_Damage2_28: 9173155707277171855
+      SF_Damage2_29: 5672233529870693793
+      SF_Damage2_3: 934698497745584751
+      SF_Damage2_30: 5964192844633114109
+      SF_Damage2_31: -3526484238134194516
+      SF_Damage2_32: -2969308930326782089
+      SF_Damage2_33: 7846147542335623552
+      SF_Damage2_34: -8365554079430821858
+      SF_Damage2_35: 7377594867703605463
+      SF_Damage2_36: -1216427476870586891
+      SF_Damage2_37: -5795581011661909350
+      SF_Damage2_38: -1920165367423353068
+      SF_Damage2_39: -7971992072235646100
+      SF_Damage2_4: -1403817611258132366
+      SF_Damage2_40: -2460572567428848318
+      SF_Damage2_41: 18844493506344941
+      SF_Damage2_42: 7135795410197894772
+      SF_Damage2_43: 5772945053209956915
+      SF_Damage2_44: -1505253811548225496
+      SF_Damage2_45: 8336708650708890098
+      SF_Damage2_46: 5330519558281464702
+      SF_Damage2_47: -4278538759943816416
+      SF_Damage2_48: -1888576995593405286
+      SF_Damage2_49: -6411466203918783594
+      SF_Damage2_5: -8639386645616868050
+      SF_Damage2_50: 5136143037743003717
+      SF_Damage2_51: -5006619812170686001
+      SF_Damage2_52: 7112589507485126942
+      SF_Damage2_53: 521672358372520142
+      SF_Damage2_54: -726307733241926516
+      SF_Damage2_55: 5798127198426446550
+      SF_Damage2_56: 8972199081727702186
+      SF_Damage2_57: 5202414058844616590
+      SF_Damage2_58: -285874816405488644
+      SF_Damage2_59: -3465774334704726183
+      SF_Damage2_6: 8585101241123634290
+      SF_Damage2_60: 6346764774804693036
+      SF_Damage2_61: -4544717943831850697
+      SF_Damage2_62: 4876130395458990902
+      SF_Damage2_63: 2884579876918507495
+      SF_Damage2_64: -5740807937233655145
+      SF_Damage2_65: 3670383191790525204
+      SF_Damage2_66: -2204824033798314798
+      SF_Damage2_67: 8874614768020852986
+      SF_Damage2_68: -2349477520752531044
+      SF_Damage2_69: -2319721323107381588
+      SF_Damage2_7: 4924629926151224799
+      SF_Damage2_8: -8333041620284026528
+      SF_Damage2_9: 1444115168126491241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

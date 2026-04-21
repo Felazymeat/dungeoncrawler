@@ -1,0 +1,2626 @@
+fileFormatVersion: 2
+guid: 3c28b44e20184224a979c8c088d35fd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5317518062239216040
+    second: People4_0
+  - first:
+      213: -7255120288246758391
+    second: People4_1
+  - first:
+      213: -3094838102770734647
+    second: People4_2
+  - first:
+      213: 7556537869403501210
+    second: People4_3
+  - first:
+      213: 3866103819082100740
+    second: People4_4
+  - first:
+      213: -3355629445967712564
+    second: People4_5
+  - first:
+      213: 2242015377529191147
+    second: People4_6
+  - first:
+      213: -1709614743883988293
+    second: People4_7
+  - first:
+      213: -2157100547262765285
+    second: People4_8
+  - first:
+      213: -6263772504092940221
+    second: People4_9
+  - first:
+      213: -6250747624396829940
+    second: People4_10
+  - first:
+      213: -4745648217454344808
+    second: People4_11
+  - first:
+      213: 666333314318182182
+    second: People4_12
+  - first:
+      213: 423823845330951615
+    second: People4_13
+  - first:
+      213: -8787394560190355638
+    second: People4_14
+  - first:
+      213: -8218488679872799960
+    second: People4_15
+  - first:
+      213: -4086335189611381895
+    second: People4_16
+  - first:
+      213: -4470313737851523355
+    second: People4_17
+  - first:
+      213: 3893105848286156210
+    second: People4_18
+  - first:
+      213: -8228617380715942105
+    second: People4_19
+  - first:
+      213: -2067330506514921047
+    second: People4_20
+  - first:
+      213: -580861251435237617
+    second: People4_21
+  - first:
+      213: 3899815888912573371
+    second: People4_22
+  - first:
+      213: 8626529120037294468
+    second: People4_23
+  - first:
+      213: 3722132947304238015
+    second: People4_24
+  - first:
+      213: -8318371072271745921
+    second: People4_25
+  - first:
+      213: 5705739698221032226
+    second: People4_26
+  - first:
+      213: -4430655545295451751
+    second: People4_27
+  - first:
+      213: -5197090888964605612
+    second: People4_28
+  - first:
+      213: -4149389659359319453
+    second: People4_29
+  - first:
+      213: 2336555306515937295
+    second: People4_30
+  - first:
+      213: 4186656836764022159
+    second: People4_31
+  - first:
+      213: 2933354756903478480
+    second: People4_32
+  - first:
+      213: -8690440560820575557
+    second: People4_33
+  - first:
+      213: 2373711438318965275
+    second: People4_34
+  - first:
+      213: 8577356555464950223
+    second: People4_35
+  - first:
+      213: 8580059910050515118
+    second: People4_36
+  - first:
+      213: 3844352103873509794
+    second: People4_37
+  - first:
+      213: -4033934451175702001
+    second: People4_38
+  - first:
+      213: 6700375360879724738
+    second: People4_39
+  - first:
+      213: 8768896915900624328
+    second: People4_40
+  - first:
+      213: -4261693230508776264
+    second: People4_41
+  - first:
+      213: 3187058631908836907
+    second: People4_42
+  - first:
+      213: -1396357976394939922
+    second: People4_43
+  - first:
+      213: 1454171799495089163
+    second: People4_44
+  - first:
+      213: -1428194909130749717
+    second: People4_45
+  - first:
+      213: 2861673285899761868
+    second: People4_46
+  - first:
+      213: -8153084898481903663
+    second: People4_47
+  - first:
+      213: 6815416660685197249
+    second: People4_48
+  - first:
+      213: 1408313821333349461
+    second: People4_49
+  - first:
+      213: 8710688055121968771
+    second: People4_50
+  - first:
+      213: 5555109981131222503
+    second: People4_51
+  - first:
+      213: 8611718134717222655
+    second: People4_52
+  - first:
+      213: 830560256397722919
+    second: People4_53
+  - first:
+      213: 4023923499255029366
+    second: People4_54
+  - first:
+      213: -3285069887892787312
+    second: People4_55
+  - first:
+      213: 4800931333931070296
+    second: People4_56
+  - first:
+      213: -1344890556029047681
+    second: People4_57
+  - first:
+      213: -7177190178918925768
+    second: People4_58
+  - first:
+      213: -2614578079431050503
+    second: People4_59
+  - first:
+      213: -4690353391667196652
+    second: People4_60
+  - first:
+      213: -7346550948432377805
+    second: People4_61
+  - first:
+      213: 1185700857885931734
+    second: People4_62
+  - first:
+      213: 196842293846592695
+    second: People4_63
+  - first:
+      213: 982518512688113565
+    second: People4_64
+  - first:
+      213: -7384161731953443580
+    second: People4_65
+  - first:
+      213: -2920666392132915185
+    second: People4_66
+  - first:
+      213: 7209642888475771540
+    second: People4_67
+  - first:
+      213: -2687390419638296288
+    second: People4_68
+  - first:
+      213: -1688762922525288507
+    second: People4_69
+  - first:
+      213: 7131712342804407343
+    second: People4_70
+  - first:
+      213: 3882200389431338695
+    second: People4_71
+  - first:
+      213: -7991637030305715693
+    second: People4_72
+  - first:
+      213: -4572584019743165545
+    second: People4_73
+  - first:
+      213: 2429766321603865256
+    second: People4_74
+  - first:
+      213: 1817647838552312544
+    second: People4_75
+  - first:
+      213: -7087547393463895688
+    second: People4_76
+  - first:
+      213: 3049132904523235317
+    second: People4_77
+  - first:
+      213: 8542043894454443826
+    second: People4_78
+  - first:
+      213: 5512937670303784054
+    second: People4_79
+  - first:
+      213: 6026670553522732253
+    second: People4_80
+  - first:
+      213: 9175507119214330012
+    second: People4_81
+  - first:
+      213: 3937213667984396745
+    second: People4_82
+  - first:
+      213: -6533206007233784798
+    second: People4_83
+  - first:
+      213: 7176426079680486915
+    second: People4_84
+  - first:
+      213: -7097035175824189522
+    second: People4_85
+  - first:
+      213: -9039443989885654159
+    second: People4_86
+  - first:
+      213: 3199417086487385449
+    second: People4_87
+  - first:
+      213: -5496384820830934421
+    second: People4_88
+  - first:
+      213: 4561945967803197648
+    second: People4_89
+  - first:
+      213: 8076194058198600615
+    second: People4_90
+  - first:
+      213: -540534319881864927
+    second: People4_91
+  - first:
+      213: -1776994192276506285
+    second: People4_92
+  - first:
+      213: 4590579443230849420
+    second: People4_93
+  - first:
+      213: 2958494025577812196
+    second: People4_94
+  - first:
+      213: 5366296816886140578
+    second: People4_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: People4_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 335
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1fd72118e9bc940800000000000000
+      internalID: 5317518062239216040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_1
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 335
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90482508982a05b90800000000000000
+      internalID: -7255120288246758391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_2
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 335
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9a107842dec05d0800000000000000
+      internalID: -3094838102770734647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 335
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92359de7273ed860800000000000000
+      internalID: 7556537869403501210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 335
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4007b21a0f827a530800000000000000
+      internalID: 3866103819082100740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 335
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccee04b3cc86e61d0800000000000000
+      internalID: -3355629445967712564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 335
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea379e6b1d3d1f10800000000000000
+      internalID: 2242015377529191147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_7
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb24608c27a3648e0800000000000000
+      internalID: -1709614743883988293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_8
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 335
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b172a972b707012e0800000000000000
+      internalID: -2157100547262765285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_9
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 335
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3486eab281c9219a0800000000000000
+      internalID: -6263772504092940221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_10
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 335
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bc53b4722e049a0800000000000000
+      internalID: -6250747624396829940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_11
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 287
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8950ba9f612142eb0800000000000000
+      internalID: -4745648217454344808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_12
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 335
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627a1f57e9a4f3900800000000000000
+      internalID: 666333314318182182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_13
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 287
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd9a44ba89b1e500800000000000000
+      internalID: 423823845330951615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_14
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 287
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4767a28437ec0680800000000000000
+      internalID: -8787394560190355638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_15
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 287
+        width: 40
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82bdc9dc61012fd80800000000000000
+      internalID: -8218488679872799960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 287
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bf80e9bcb6a47c0800000000000000
+      internalID: -4086335189611381895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_17
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 287
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeafc4175146f1c0800000000000000
+      internalID: -4470313737851523355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_18
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 287
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b597187427170630800000000000000
+      internalID: 3893105848286156210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_19
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 287
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f22ddd6141ecd80800000000000000
+      internalID: -8228617380715942105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_20
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 287
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a989d58bdd5f43e0800000000000000
+      internalID: -2067330506514921047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_21
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 287
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fe964f4cd50f7f0800000000000000
+      internalID: -580861251435237617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_22
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 287
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3ee0c83edee1630800000000000000
+      internalID: 3899815888912573371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_23
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 239
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d264878697b770800000000000000
+      internalID: 8626529120037294468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_24
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 287
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbc8d2e13ca7a330800000000000000
+      internalID: 3722132947304238015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_25
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 239
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c7b5715953f8c80800000000000000
+      internalID: -8318371072271745921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_26
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 239
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2232f45760cde2f40800000000000000
+      internalID: 5705739698221032226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 239
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999cc8491462382c0800000000000000
+      internalID: -4430655545295451751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_28
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 239
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45978d13f5930e7b0800000000000000
+      internalID: -5197090888964605612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_29
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 239
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36a6537d6186a66c0800000000000000
+      internalID: -4149389659359319453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_30
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 239
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08bfe2fbac1d6020800000000000000
+      internalID: 2336555306515937295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_31
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 239
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85b7cf063ef91a30800000000000000
+      internalID: 4186656836764022159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_32
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 239
+        width: 34
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d42f6d1c9e55b820800000000000000
+      internalID: 2933354756903478480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_33
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 239
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2a4a69a5a556780800000000000000
+      internalID: -8690440560820575557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_34
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 239
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1298480afd11f020800000000000000
+      internalID: 2373711438318965275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_35
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 191
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc14b58a754e80770800000000000000
+      internalID: 8577356555464950223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_36
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 239
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea88122770f721770800000000000000
+      internalID: 8580059910050515118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_37
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 191
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9f7e6ced1e95530800000000000000
+      internalID: 3844352103873509794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_38
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 191
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0246764df59408c0800000000000000
+      internalID: -4033934451175702001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_39
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 143
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8040ff3e38cfc50800000000000000
+      internalID: 6700375360879724738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_40
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 191
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd6640194161b970800000000000000
+      internalID: 8768896915900624328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_41
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 191
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b466d5169c6bd4c0800000000000000
+      internalID: -4261693230508776264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_42
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 191
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26c441a0f4ba3c20800000000000000
+      internalID: 3187058631908836907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_43
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 191
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee142b591d32f9ce0800000000000000
+      internalID: -1396357976394939922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_44
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 191
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c9b4f0c814e2410800000000000000
+      internalID: 1454171799495089163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_45
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 191
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be88d3b0c480e2ce0800000000000000
+      internalID: -1428194909130749717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_46
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 191
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8b74511b4b6b720800000000000000
+      internalID: 2861673285899761868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_47
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 191
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d762625b7c6ade80800000000000000
+      internalID: -8153084898481903663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_48
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 191
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf8b60e759359e50800000000000000
+      internalID: 6815416660685197249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_49
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 143
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554e8dc75f55b8310800000000000000
+      internalID: 1408313821333349461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_50
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 95
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e78ca82a492e870800000000000000
+      internalID: 8710688055121968771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_51
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 143
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edad897817b71d40800000000000000
+      internalID: 5555109981131222503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_52
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 143
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe0c954408f28770800000000000000
+      internalID: 8611718134717222655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_53
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 143
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725c427172eb68b00800000000000000
+      internalID: 830560256397722919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_54
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 143
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e51785a19d7d730800000000000000
+      internalID: 4023923499255029366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_55
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 143
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f61dd87561962d0800000000000000
+      internalID: -3285069887892787312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_56
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 143
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853f00e9c9550a240800000000000000
+      internalID: 4800931333931070296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_57
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 143
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c6c123a2df55de0800000000000000
+      internalID: -1344890556029047681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_58
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 143
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a7d140f8f756c90800000000000000
+      internalID: -7177190178918925768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_59
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 143
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa3df1e61727bbd0800000000000000
+      internalID: -2614578079431050503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_60
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 143
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc0aad07488eeb0800000000000000
+      internalID: -4690353391667196652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_61
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 95
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338016a06decb0a90800000000000000
+      internalID: -7346550948432377805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_62
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 47
+        width: 30
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8ba2ce5a4747010800000000000000
+      internalID: 1185700857885931734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_63
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 95
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bccf79f5035bb200800000000000000
+      internalID: 196842293846592695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_64
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 95
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d972506b16b92ad00800000000000000
+      internalID: 982518512688113565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_65
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 95
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40db1ea1700368990800000000000000
+      internalID: -7384161731953443580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_66
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 95
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00fe750465b777d0800000000000000
+      internalID: -2920666392132915185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_67
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 95
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492050d320ccd0460800000000000000
+      internalID: 7209642888475771540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_68
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 95
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021eba8d6a874bad0800000000000000
+      internalID: -2687390419638296288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_69
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 95
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c79705c11f4098e0800000000000000
+      internalID: -1688762922525288507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_70
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 95
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f242021279ee8f260800000000000000
+      internalID: 7131712342804407343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_71
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 95
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c620f67fa850e530800000000000000
+      internalID: 3882200389431338695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_72
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 95
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a25c26670081190800000000000000
+      internalID: -7991637030305715693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_73
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 47
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b4958f0bea80c0800000000000000
+      internalID: -4572584019743165545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_74
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aae766989348b120800000000000000
+      internalID: 2429766321603865256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_75
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 47
+        width: 30
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eacaaf2415993910800000000000000
+      internalID: 1817647838552312544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_76
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 47
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879b6d37239f3ad90800000000000000
+      internalID: -7087547393463895688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_77
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 47
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ffff0fb832b05a20800000000000000
+      internalID: 3049132904523235317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_78
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 47
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f50c01aaf6b8670800000000000000
+      internalID: 8542043894454443826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_79
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 47
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c93533a93e18c40800000000000000
+      internalID: 5512937670303784054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_80
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 47
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc770110f803a350800000000000000
+      internalID: 6026670553522732253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_81
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 47
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9086da6c13f55f70800000000000000
+      internalID: 9175507119214330012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_82
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 47
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1d50588fac3a630800000000000000
+      internalID: 3937213667984396745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_83
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 47
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224d16630c36555a0800000000000000
+      internalID: -6533206007233784798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_84
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 47
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e54344f79c79360800000000000000
+      internalID: 7176426079680486915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_85
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea71c8afb14428d90800000000000000
+      internalID: -7097035175824189522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_86
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b63df85917d8280800000000000000
+      internalID: -9039443989885654159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_87
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 0
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965556093ec966c20800000000000000
+      internalID: 3199417086487385449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_88
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 0
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ae585602be8b3b0800000000000000
+      internalID: -5496384820830934421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_89
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d86f6fffa94f4f30800000000000000
+      internalID: 4561945967803197648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_90
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab4c08d4b7641070800000000000000
+      internalID: 8076194058198600615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_91
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 129b88266e2af78f0800000000000000
+      internalID: -540534319881864927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_92
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 0
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3593d617239d657e0800000000000000
+      internalID: -1776994192276506285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_93
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 0
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c893cf28ea305bf30800000000000000
+      internalID: 4590579443230849420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_94
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e05ea834aeae0920800000000000000
+      internalID: 2958494025577812196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: People4_95
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 0
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aecec9e58ae87a40800000000000000
+      internalID: 5366296816886140578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      People4_0: 5317518062239216040
+      People4_1: -7255120288246758391
+      People4_10: -6250747624396829940
+      People4_11: -4745648217454344808
+      People4_12: 666333314318182182
+      People4_13: 423823845330951615
+      People4_14: -8787394560190355638
+      People4_15: -8218488679872799960
+      People4_16: -4086335189611381895
+      People4_17: -4470313737851523355
+      People4_18: 3893105848286156210
+      People4_19: -8228617380715942105
+      People4_2: -3094838102770734647
+      People4_20: -2067330506514921047
+      People4_21: -580861251435237617
+      People4_22: 3899815888912573371
+      People4_23: 8626529120037294468
+      People4_24: 3722132947304238015
+      People4_25: -8318371072271745921
+      People4_26: 5705739698221032226
+      People4_27: -4430655545295451751
+      People4_28: -5197090888964605612
+      People4_29: -4149389659359319453
+      People4_3: 7556537869403501210
+      People4_30: 2336555306515937295
+      People4_31: 4186656836764022159
+      People4_32: 2933354756903478480
+      People4_33: -8690440560820575557
+      People4_34: 2373711438318965275
+      People4_35: 8577356555464950223
+      People4_36: 8580059910050515118
+      People4_37: 3844352103873509794
+      People4_38: -4033934451175702001
+      People4_39: 6700375360879724738
+      People4_4: 3866103819082100740
+      People4_40: 8768896915900624328
+      People4_41: -4261693230508776264
+      People4_42: 3187058631908836907
+      People4_43: -1396357976394939922
+      People4_44: 1454171799495089163
+      People4_45: -1428194909130749717
+      People4_46: 2861673285899761868
+      People4_47: -8153084898481903663
+      People4_48: 6815416660685197249
+      People4_49: 1408313821333349461
+      People4_5: -3355629445967712564
+      People4_50: 8710688055121968771
+      People4_51: 5555109981131222503
+      People4_52: 8611718134717222655
+      People4_53: 830560256397722919
+      People4_54: 4023923499255029366
+      People4_55: -3285069887892787312
+      People4_56: 4800931333931070296
+      People4_57: -1344890556029047681
+      People4_58: -7177190178918925768
+      People4_59: -2614578079431050503
+      People4_6: 2242015377529191147
+      People4_60: -4690353391667196652
+      People4_61: -7346550948432377805
+      People4_62: 1185700857885931734
+      People4_63: 196842293846592695
+      People4_64: 982518512688113565
+      People4_65: -7384161731953443580
+      People4_66: -2920666392132915185
+      People4_67: 7209642888475771540
+      People4_68: -2687390419638296288
+      People4_69: -1688762922525288507
+      People4_7: -1709614743883988293
+      People4_70: 7131712342804407343
+      People4_71: 3882200389431338695
+      People4_72: -7991637030305715693
+      People4_73: -4572584019743165545
+      People4_74: 2429766321603865256
+      People4_75: 1817647838552312544
+      People4_76: -7087547393463895688
+      People4_77: 3049132904523235317
+      People4_78: 8542043894454443826
+      People4_79: 5512937670303784054
+      People4_8: -2157100547262765285
+      People4_80: 6026670553522732253
+      People4_81: 9175507119214330012
+      People4_82: 3937213667984396745
+      People4_83: -6533206007233784798
+      People4_84: 7176426079680486915
+      People4_85: -7097035175824189522
+      People4_86: -9039443989885654159
+      People4_87: 3199417086487385449
+      People4_88: -5496384820830934421
+      People4_89: 4561945967803197648
+      People4_9: -6263772504092940221
+      People4_90: 8076194058198600615
+      People4_91: -540534319881864927
+      People4_92: -1776994192276506285
+      People4_93: 4590579443230849420
+      People4_94: 2958494025577812196
+      People4_95: 5366296816886140578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
