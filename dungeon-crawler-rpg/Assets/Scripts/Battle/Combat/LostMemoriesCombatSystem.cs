@@ -411,74 +411,80 @@ namespace LostMemories.Combat
                 case "Kael":
                     ResolveSingleSkill(targetIndex, DamageType.Physical, CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Physical, Enemies[targetIndex]) * 1.5f), false, "Rend", result, 50, 8);
                     break;
+
                 case "Lyra":
-                {
                     ValidateTarget(targetIndex);
-                    EnemyState enemy = Enemies[targetIndex];
-                    DamageResult hit = DamageEnemy(enemy, CombatMath.DamageToEnemy(attack, DamageType.Magic, enemy), DamageType.Magic, Player.Accuracy, enemy.Evasion, false);
-                    result.DamageResults.Add(hit);
-                    result.AddLog($"Arcane Surge! {hit.Damage} MAG -> {enemy.Name} {hit.HitLabel}{WeakResistSuffix(hit)}");
-                    DoSplash(targetIndex, hit.Damage, result);
-                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 50 + hit.Damage / 8);
+                    EnemyState enemyLyra = Enemies[targetIndex];
+                    DamageResult hitLyra = DamageEnemy(enemyLyra, CombatMath.DamageToEnemy(attack, DamageType.Magic, enemyLyra), DamageType.Magic, Player.Accuracy, enemyLyra.Evasion, false);
+                    result.DamageResults.Add(hitLyra);
+                    result.AddLog($"Arcane Surge! {hitLyra.Damage} MAG -> {enemyLyra.Name} {hitLyra.HitLabel}{WeakResistSuffix(hitLyra)}");
+                    DoSplash(targetIndex, hitLyra.Damage, result);
+                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 50 + hitLyra.Damage / 8);
                     break;
-                }
+
                 case "Vance":
-                {
                     ValidateTarget(targetIndex);
-                    EnemyState enemy = Enemies[targetIndex];
-                    int rawDamage = Math.Max(1, CombatMath.FloorToInt(attack * 0.6f * CombatMath.PositionMultiplier(enemy.Position, DamageType.Range)));
-                    DamageResult hit = DamageEnemy(enemy, rawDamage, DamageType.Range, Player.Accuracy, enemy.Evasion, true);
-                    result.DamageResults.Add(hit);
-                    result.AddLog($"Snipe! {hit.Damage} RNG (bypass EVA) -> {enemy.Name} {hit.HitLabel}{WeakResistSuffix(hit)}");
-                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 40 + hit.Damage / 8);
+                    EnemyState enemyVance = Enemies[targetIndex];
+                    int rawDamageVance = Math.Max(1, CombatMath.FloorToInt(attack * 0.6f * CombatMath.PositionMultiplier(enemyVance.Position, DamageType.Range)));
+                    DamageResult hitVance = DamageEnemy(enemyVance, rawDamageVance, DamageType.Range, Player.Accuracy, enemyVance.Evasion, true);
+                    result.DamageResults.Add(hitVance);
+                    result.AddLog($"Snipe! {hitVance.Damage} RNG (bypass EVA) -> {enemyVance.Name} {hitVance.HitLabel}{WeakResistSuffix(hitVance)}");
+                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 40 + hitVance.Damage / 8);
                     break;
-                }
+
                 case "Mira":
                     Player.ShieldCharges = 2;
                     Player.ShieldTurns = 3;
                     result.AddLog("Mystic Barrier! Blokir 2 PHY/MAG. [3 turn]");
                     break;
+
                 case "Thorne":
-                    ResolveSingleSkill(targetIndex, DamageType.Physical, CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Physical, Enemies[targetIndex]) * 2f), false, "OVERWHELM", result, 80, 6);
+                    // Thorne: 2.5x multiplier jika HP musuh di bawah 50%
+                    float thorneMult = (float)Enemies[targetIndex].Hp / Enemies[targetIndex].MaxHp <= 0.5f ? 2.5f : 2.0f;
+                    int thorneBaseDmg = CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Physical, Enemies[targetIndex]) * thorneMult);
+                    ResolveSingleSkill(targetIndex, DamageType.Physical, thorneBaseDmg, false, "OVERWHELM", result, 80, 6);
                     break;
+
                 case "Eira":
                     result.AddLog("Volley! Panah menghujani semua musuh!");
                     foreach (EnemyState enemy in Enemies.Where(e => e.Hp > 0))
                     {
-                        int rawDamage = Math.Max(1, CombatMath.FloorToInt(attack * 0.7f * CombatMath.PositionMultiplier(enemy.Position, DamageType.Range)));
-                        DamageResult hit = DamageEnemy(enemy, rawDamage, DamageType.Range, Player.Accuracy, enemy.Evasion, true);
-                        result.DamageResults.Add(hit);
-                        result.AddLog($"-> {enemy.Name}: {hit.Damage} RNG {hit.HitLabel}{WeakResistSuffix(hit)}");
+                        int eiraRawDmg = Math.Max(1, CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Range, enemy) * 0.7f));
+                        DamageResult hitEira = DamageEnemy(enemy, eiraRawDmg, DamageType.Range, Player.Accuracy, enemy.Evasion, true); // bypass evasion
+                        result.DamageResults.Add(hitEira);
+                        result.AddLog($"-> {enemy.Name}: {hitEira.Damage} RNG {hitEira.HitLabel}{WeakResistSuffix(hitEira)}");
                     }
-
                     Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 60);
                     break;
+
                 case "Colt":
-                {
                     ValidateTarget(targetIndex);
-                    EnemyState enemy = Enemies[targetIndex];
-                    DamageResult hit = DamageEnemy(enemy, CombatMath.DamageToEnemy(attack * 2.2f, DamageType.Physical, enemy), DamageType.Physical, Player.Accuracy, enemy.Evasion, false);
-                    enemy.DefenseDebuffMultiplier = 0.7f;
-                    enemy.DefenseDebuffTurns = 2;
-                    result.DamageResults.Add(hit);
-                    result.AddLog($"IRON BREAK! {hit.Damage} PHY -> {enemy.Name} {hit.HitLabel}{WeakResistSuffix(hit)}");
-                    result.AddLog($"{enemy.Name} DEF turun 30% (2 turn)!");
-                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 70 + hit.Damage / 6);
+                    EnemyState enemyColt = Enemies[targetIndex];
+                    int coltRawDmg = CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Physical, enemyColt) * 1.8f);
+                    DamageResult hitColt = DamageEnemy(enemyColt, coltRawDmg, DamageType.Physical, Player.Accuracy, enemyColt.Evasion, false);
+                    
+                    enemyColt.DefenseDebuffMultiplier = 0.7f;
+                    enemyColt.DefenseDebuffTurns = 2;
+                    result.DamageResults.Add(hitColt);
+                    result.AddLog($"IRON BREAK! {hitColt.Damage} PHY -> {enemyColt.Name} {hitColt.HitLabel}{WeakResistSuffix(hitColt)}");
+                    result.AddLog($"{enemyColt.Name} DEF turun 30% (2 turn)!");
+                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 70 + hitColt.Damage / 6);
                     break;
-                }
+
                 case "Seraph":
-                {
                     ValidateTarget(targetIndex);
-                    EnemyState enemy = Enemies[targetIndex];
-                    DamageResult hit = DamageEnemy(enemy, CombatMath.DamageToEnemy(attack, DamageType.Magic, enemy), DamageType.Magic, Player.Accuracy, enemy.Evasion, false);
-                    int heal = CombatMath.FloorToInt(hit.Damage * 0.4f);
+                    EnemyState enemySeraph = Enemies[targetIndex];
+                    int seraphRawDmg = CombatMath.FloorToInt(CombatMath.DamageToEnemy(attack, DamageType.Magic, enemySeraph) * 0.65f);
+                    DamageResult hitSeraph = DamageEnemy(enemySeraph, seraphRawDmg, DamageType.Magic, Player.Accuracy, enemySeraph.Evasion, false);
+                    
+                    int heal = CombatMath.FloorToInt(hitSeraph.Damage * 0.35f);
                     Player.Hp = Math.Min(Player.MaxHp, Player.Hp + heal);
-                    result.DamageResults.Add(hit);
-                    result.AddLog($"Soul Drain! {hit.Damage} MAG -> {enemy.Name} {hit.HitLabel}{WeakResistSuffix(hit)}");
+                    
+                    result.DamageResults.Add(hitSeraph);
+                    result.AddLog($"Soul Drain! {hitSeraph.Damage} MAG -> {enemySeraph.Name} {hitSeraph.HitLabel}{WeakResistSuffix(hitSeraph)}");
                     result.AddLog($"Memulihkan {heal} HP!");
-                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 40 + hit.Damage / 8);
+                    Player.Gauge = Math.Min(Player.MaxGauge, Player.Gauge + 40 + hitSeraph.Damage / 8);
                     break;
-                }
             }
         }
 
@@ -495,7 +501,8 @@ namespace LostMemories.Combat
         private void ResolveKimewaza(CombatResult result)
         {
             float gaugeRatio = Player.MaxGauge <= 0 ? 0f : (float)Player.Gauge / Player.MaxGauge;
-            int specialAttack = CombatMath.FloorToInt(gaugeRatio * Player.Attack * 3f * Player.AttackBuffMultiplier);
+
+            int specialAttack = CombatMath.FloorToInt(gaugeRatio * (Player.Attack + Player.AttackBuffFlat) * 3f * Player.AttackBuffMultiplier);
             DamageType type = Player.ActiveStance;
 
             result.AddLog("KENANGAN PENUH !!!");
@@ -505,7 +512,6 @@ namespace LostMemories.Combat
                 result.DamageResults.Add(hit);
                 result.AddLog($"-> {enemy.Name}: {hit.Damage} dmg {hit.HitLabel}{WeakResistSuffix(hit)}");
             }
-
             Player.Gauge = 0;
         }
 

@@ -2,7 +2,6 @@
 
 namespace LostMemories.Combat
 {
-    // Pure combat formulas ported from the prototype, including defense, positioning, and accuracy rolls.
     public static class CombatMath
     {
         public const float GlancingMultiplier = 0.6f;
@@ -14,35 +13,15 @@ namespace LostMemories.Combat
 
         public static float PositionMultiplier(EnemyPosition position, DamageType type)
         {
-            if (position == EnemyPosition.Front && type == DamageType.Physical)
-            {
-                return 2f;
-            }
+            // WEAK
+            if (position == EnemyPosition.Front && type == DamageType.Physical) return 2f;
+            if (position == EnemyPosition.Mid && type == DamageType.Magic) return 2f;
+            if (position == EnemyPosition.Back && type == DamageType.Range) return 2f;
 
-            if (position == EnemyPosition.Mid && type == DamageType.Magic)
-            {
-                return 2f;
-            }
-
-            if (position == EnemyPosition.Back && type == DamageType.Range)
-            {
-                return 2f;
-            }
-
-            if (position == EnemyPosition.Front && type != DamageType.Physical)
-            {
-                return 0.5f;
-            }
-
-            if (position == EnemyPosition.Mid && type != DamageType.Magic)
-            {
-                return 0.5f;
-            }
-
-            if (position == EnemyPosition.Back && type != DamageType.Range)
-            {
-                return 0.5f;
-            }
+            // RESIST (Diperbaiki ke 0.6f sesuai balancing HTML terakhir)
+            if (position == EnemyPosition.Front && type != DamageType.Physical) return 0.6f;
+            if (position == EnemyPosition.Mid && type != DamageType.Magic) return 0.6f;
+            if (position == EnemyPosition.Back && type != DamageType.Range) return 0.6f;
 
             return 1f;
         }
@@ -52,13 +31,14 @@ namespace LostMemories.Combat
             float defensePercent = DefensePercent(enemy.Defense * enemy.DefenseDebuffMultiplier);
             float baseDamage;
 
+            // BASE MULTIPLIER (Diperbaiki sesuai HTML terakhir)
             if (type == DamageType.Physical)
             {
-                baseDamage = attack * 0.95f * (1f - defensePercent);
+                baseDamage = attack * 1.05f * (1f - defensePercent); // Dari 0.95 ke 1.05
             }
             else if (type == DamageType.Magic)
             {
-                baseDamage = attack * 0.8f * (1f - defensePercent * 0.5f);
+                baseDamage = attack * 0.85f * (1f - defensePercent * 0.5f); // Dari 0.8 ke 0.85
             }
             else
             {
@@ -99,9 +79,6 @@ namespace LostMemories.Combat
             };
         }
 
-        public static int FloorToInt(float value)
-        {
-            return (int)Math.Floor(value);
-        }
+        public static int FloorToInt(float value) { return (int)Math.Floor(value); }
     }
 }

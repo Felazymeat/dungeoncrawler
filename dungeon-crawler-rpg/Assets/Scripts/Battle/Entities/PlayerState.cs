@@ -41,6 +41,10 @@ namespace LostMemories.Combat
         public int EvasionBuffTurns;
         public int SuppressedTurns;
 
+        public int AttackBuffFlat { get; set; }
+        
+        public bool BurstPending { get; set; }
+
         public int[] Loadout = { 0, 1, 2 };
         public List<ItemStack> Bag = new List<ItemStack>();
 

@@ -25,6 +25,10 @@ namespace LostMemories.Combat
         [SerializeField] private EnemyCardUI enemyCardPrefab;
         [SerializeField] private Transform enemyContainer;
 
+        [Header("Visual Controllers")]
+        [SerializeField] private Animator playerAnimator;
+        [SerializeField] private Animator[] enemyAnimators; 
+
         [Header("Turn Timing")]
         [SerializeField] private float playerActionDelay = 0.25f;
         [SerializeField] private float enemyActionDelay = 0.5f;
@@ -480,8 +484,52 @@ namespace LostMemories.Combat
         // =========================
         protected virtual void OnPlayerTurnStarted() { }
         protected virtual IEnumerator OnEnemyTurnStarted(int enemyIndex) { yield return null; }
-        protected virtual IEnumerator OnPlayerActionResolved(CombatResult result) { yield return null; }
-        protected virtual IEnumerator OnEnemyActionResolved(int enemyIndex, CombatResult result) { yield return null; }
+        protected virtual IEnumerator OnPlayerActionResolved(CombatResult result) 
+        { 
+            if (result.DamageResults.Count > 0 && !result.DamageResults[0].IsResisted)
+            {
+                if (playerAnimator != null)
+                {
+                    playerAnimator.SetTrigger("TrgAttack");
+                }
+                
+                yield return new WaitForSeconds(0.2f); 
+
+                yield return new WaitForSeconds(0.4f); 
+            }
+            else
+            {
+                yield return null; 
+            }
+        }
+
+        protected virtual IEnumerator OnEnemyActionResolved(int enemyIndex, CombatResult result) 
+        { 
+            if (result.DamageResults.Count > 0)
+            {
+                // Memicu animasi musuh (Nanti setelah EnemyCards siap)
+                if (enemyAnimators != null && enemyIndex >= 0 && enemyIndex < enemyAnimators.Length)
+                {
+                    if (enemyAnimators[enemyIndex] != null)
+                    {
+                        enemyAnimators[enemyIndex].SetTrigger("TrgAttack");
+                    }
+                }
+
+                yield return new WaitForSeconds(0.2f);
+
+                if (playerAnimator != null)
+                {
+                    playerAnimator.SetTrigger("TrgHit");
+                }
+                
+                yield return new WaitForSeconds(0.4f);
+            }
+            else
+            {
+                yield return null; 
+            }
+        }
         protected virtual void OnBattleStateChanged() { }
         protected virtual void OnBattleWon(CombatResult victoryResult) { }
         protected virtual void OnBattleLost(CombatResult defeatResult) { }
